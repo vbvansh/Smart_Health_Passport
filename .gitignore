@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Data & Uploads (keep patient files and local DBs out of Git)
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+
+# Node / Frontend (for later)
+node_modules/
+.next/
+dist/
+build/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
