@@ -95,8 +95,18 @@ class TestWeb(unittest.TestCase):
         self.assertEqual(answer.status_code, 403)
 
     def test_too_many_requests_are_slowed_down(self) -> None:
-        codes = [self.client.delete("/api/share").status_code for _ in range(95)]
+        # Inventing a new sender address for every request must not help.
+        codes = [
+            self.client.delete("/api/share", headers={"x-forwarded-for": f"10.0.0.{n}"}).status_code for n in range(95)
+        ]
         self.assertEqual((codes[0], codes[-1]), (200, 429))
+        web._recent.clear()
+        with mock.patch.object(web, "ON_HTTPS", True):
+            codes = [
+                self.client.delete("/api/share", headers={"x-forwarded-for": f"10.0.0.{n}"}).status_code
+                for n in range(95)
+            ]
+        self.assertEqual(codes[-1], 429)
 
     def test_erase_and_safety_headers(self) -> None:
         self.client.post("/api/samples/meera")

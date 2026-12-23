@@ -67,8 +67,9 @@ _recent: dict[str, deque[float]] = defaultdict(deque)
 
 def _too_many(request: Request, limit: int = 90) -> bool:
     """At most `limit` changing requests per minute from one address."""
-    forwarded = request.headers.get("x-forwarded-for", "") if ON_HTTPS else ""
-    address = forwarded.split(",")[0].strip() or (request.client.host if request.client else "?")
+    # Anyone can invent an "x-forwarded-for" address. This one is set by Cloudflare, in front of Render.
+    confirmed = request.headers.get("cf-connecting-ip", "") if ON_HTTPS else ""
+    address = confirmed or (request.client.host if request.client else "?")
     now, times = time.monotonic(), _recent[address]
     while times and now - times[0] > 60:
         times.popleft()
@@ -92,6 +93,8 @@ async def guard(request: Request, call_next):
     response = await call_next(request)
     for name, value in HEADERS.items():
         response.headers.setdefault(name, value)
+    if ON_HTTPS:
+        response.headers["Strict-Transport-Security"] = "max-age=31536000"
     if request.url.path.startswith("/api/"):
         response.headers["Cache-Control"] = "no-store"
     return response
