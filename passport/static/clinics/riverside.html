@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>New patient intake (demo)</title><link rel="stylesheet" href="clinic.css"><script src="clinic.js" defer></script><style>:root { --brand: #7a2f45; }</style></head>
+<body>
+<header><h1>Riverside Family Medicine</h1><p>New patient intake packet. Demo only, this clinic is made up.</p></header>
+<form>
+  <p class="steps"></p>
+  <div data-page><fieldset><legend>About you</legend><div class="grid">
+      <div><label for="fn">First name *</label><input id="fn"></div><div><label for="mi">Middle initial</label><input id="mi" maxlength="20"></div><div><label for="ln">Last name *</label><input id="ln"></div>
+      <div><label for="dob">Date of birth *</label><input id="dob" type="date"></div><div><label for="em">Email</label><input id="em" type="email"></div><div><label for="ph">Best phone number</label><input id="ph" type="tel"></div>
+      <div><label for="ad">Street address, city, state, ZIP</label><input id="ad"></div><div><label for="ssn">Social Security number</label><input id="ssn"></div></div></fieldset>
+    <fieldset class="inline"><legend>Sex</legend><label><input type="radio" name="sex" value="1"> Male</label><label><input type="radio" name="sex" value="2"> Female</label><label><input type="radio" name="sex" value="3"> Other</label></fieldset>
+    <div class="buttons"><button type="button" class="next">Next</button></div></div>
+  <div data-page><fieldset><legend>Emergency contact</legend><div class="grid"><label>Emergency contact name <input name="ec"></label><label>Relationship to emergency contact <input name="er"></label><label>Emergency contact phone <input name="ep" type="tel"></label></div></fieldset>
+    <fieldset><legend>Insurance</legend><div class="grid"><label>Insurance company <input name="ic"></label><label>Member ID <input name="mid"></label></div></fieldset>
+    <div class="buttons"><button type="button" class="back">Back</button><button type="button" class="next">Next</button></div></div>
+  <div data-page><fieldset class="inline"><legend>Do you have any allergies?</legend><label><input type="radio" name="al" value="y"> Yes</label><label><input type="radio" name="al" value="n"> No</label></fieldset>
+    <fieldset><legend>Your health</legend><div style="display:grid;gap:12px"><label>If yes, list each allergy and your reaction <textarea name="ald" rows="2"></textarea></label><label>Current medications, including dose and how often <textarea name="md" rows="6"></textarea></label><label>Past surgeries and hospitalizations <textarea name="ps" rows="2"></textarea></label><label>Family medical history <textarea name="fh" rows="2"></textarea></label></div></fieldset>
+    <fieldset class="inline"><legend>Check all that apply to you</legend><label><input type="checkbox" name="c1"> Diabetes</label><label><input type="checkbox" name="c2"> High blood pressure</label><label><input type="checkbox" name="c3"> High cholesterol</label><label><input type="checkbox" name="c4"> Heart disease</label><label><input type="checkbox" name="c5"> Kidney disease</label><label><input type="checkbox" name="c6"> Asthma</label><label><input type="checkbox" name="c7"> Stroke</label><label><input type="checkbox" name="c8"> Thyroid problems</label><label><input type="checkbox" name="c9"> Cancer</label></fieldset>
+    <div class="buttons"><button type="button" class="back">Back</button><button type="button" class="next">Next</button></div></div>
+  <div data-page><fieldset><legend>Your visit</legend><label>Reason for your visit today <textarea name="rv" rows="3"></textarea></label></fieldset>
+    <fieldset class="inline"><legend>Agreement</legend><label><input type="checkbox" name="ag"> I consent to treatment and agree to the privacy policy</label></fieldset>
+    <div class="grid"><label>Signature <input name="sg"></label><label>Today's date <input name="td" type="date"></label></div>
+    <div class="buttons"><button type="button" class="back">Back</button><button type="submit">Submit packet</button></div></div>
+</form>
+</body></html>

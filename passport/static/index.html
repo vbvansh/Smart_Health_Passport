@@ -1,1 +1,26 @@
-<!doctype html><title>Smart Health Passport</title>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Health Passport</title>
+  <meta name="description" content="Turn scattered medical papers into one health record where every fact links back to the paper it came from.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="fill.js" defer></script>
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <a class="brand" href="./" aria-label="Smart Health Passport, start page">
+      <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="2" width="18" height="22" rx="3"/><path d="M13 7.5v7M9.5 11h7M9 19h8"/></svg>
+      Smart Health Passport</a>
+    <div class="who" id="who"></div>
+  </div></div>
+  <main id="main" class="wrap"><p style="padding:60px 0">Loading…</p></main>
+  <footer class="wrap site-foot">This is a demo, not medical advice. Always ask a doctor or pharmacist before you change a medicine.</footer>
+  <dialog id="proof" aria-label="Original paper"></dialog>
+  <noscript><p class="wrap">This website needs JavaScript.</p></noscript>
+</body>
+</html>

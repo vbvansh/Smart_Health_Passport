@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OPD registration (demo)</title><link rel="stylesheet" href="clinic.css"><script src="clinic.js" defer></script><style>:root { --brand: #0b6b5d; }</style></head>
+<body>
+<header><h1>Sunrise Clinic</h1><p>OPD registration form. Demo only, this clinic is made up.</p></header>
+<form>
+  <fieldset><legend>Patient details</legend><div class="grid">
+    <label>Patient's full name <input name="pname"></label>
+    <label>Age <input name="age" type="number"></label>
+    <label>Gender <select name="gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Other</option></select></label>
+    <label>Blood group <select name="bg"><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></label>
+    <label>Mobile no. <input name="mob" type="tel"></label>
+    <label>Aadhaar number (optional) <input name="aad"></label>
+  </div><label style="margin-top:12px">Address <textarea name="addr" rows="2"></textarea></label></fieldset>
+  <fieldset><legend>In an emergency</legend><div class="grid">
+    <label>Name of person to contact in an emergency <input name="ename"></label>
+    <label>Relation to patient <input name="erel"></label>
+    <label>Emergency mobile number <input name="emob" type="tel"></label>
+  </div></fieldset>
+  <fieldset><legend>Medical details</legend><div style="display:grid;gap:12px">
+    <label>Known drug allergies <textarea name="allergy" rows="2"></textarea></label>
+    <label>Existing illnesses (sugar, BP, thyroid etc.) - chronic conditions <textarea name="ill" rows="3"></textarea></label>
+    <label>Medicines you take now, with dose <textarea name="meds" rows="7"></textarea></label>
+    <label>Past surgeries or hospital stays <textarea name="past" rows="2"></textarea></label>
+    <label>Chief complaint today <textarea name="cc" rows="2"></textarea></label>
+  </div></fieldset>
+  <div class="grid"><label>Date <input name="date" type="date"></label><label>Patient's signature <input name="sign"></label></div>
+  <div class="buttons"><button type="submit">Submit registration</button></div>
+</form>
+</body></html>
