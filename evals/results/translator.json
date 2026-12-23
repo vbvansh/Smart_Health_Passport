@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "patients": 20,
+  "texts": 60,
+  "en": {
+    "texts": 20,
+    "sent_back_once_by_our_checker": 0,
+    "replaced_by_the_plain_version": 0,
+    "texts_with_a_claim_the_second_ai_questions": 1
+  },
+  "hi": {
+    "texts": 20,
+    "sent_back_once_by_our_checker": 0,
+    "replaced_by_the_plain_version": 0,
+    "texts_with_a_claim_the_second_ai_questions": 0
+  },
+  "doctor": {
+    "texts": 20,
+    "sent_back_once_by_our_checker": 0,
+    "replaced_by_the_plain_version": 0,
+    "texts_with_a_claim_the_second_ai_questions": 0
+  }
+}
