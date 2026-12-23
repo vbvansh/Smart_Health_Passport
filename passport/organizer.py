@@ -9,11 +9,13 @@ import hashlib
 import re
 from collections import Counter
 from collections.abc import Iterable
-from datetime import date, timedelta
+from datetime import date
 from difflib import SequenceMatcher
+from itertools import combinations
 
 from pydantic import BaseModel, Field
 
+from passport.courses import is_current
 from passport.labs import (
     BLOOD_PRESSURE,
     build_trends,
@@ -25,10 +27,10 @@ from passport.labs import (
 )
 from passport.medicines import (
     clean_name,
-    days_of,
     families_of,
     family_of_allergy,
     ingredients_of,
+    same_strength,
     strength_of,
     times_a_day,
 )
@@ -114,12 +116,28 @@ def is_same_person(one: str, other: str) -> bool:
     if not short:
         return True
     left = list(long)
-    for word in short:
-        match = next((w for w in left if alike(word, w)), None)
-        if match is None:
+    leaned_on_initial = False
+    for word in sorted(short, key=len, reverse=True):  # Full words before initials.
+        matches = [w for w in left if alike(word, w)]
+        if not matches:
             return False
-        left.remove(match)
+        best = word if word in matches else max(matches, key=len)
+        leaned_on_initial |= len(word) > 1 and len(best) == 1
+        left.remove(best)
+    # 'Suresh Iyer' is not 'Meera S. Iyer': the S fits, but then 'Meera' is left unexplained.
+    if leaned_on_initial and any(len(w) > 1 for w in left):
+        return False
     return any(len(w) > 1 for w in short)
+
+
+def tidy_name(name: str) -> str:
+    """'BROOKS, DANIEL' and 'Mr. Daniel Brooks' both become 'Daniel Brooks'."""
+    last, comma, first = name.partition(",")
+    if comma and first.strip():
+        name = f"{first.strip()} {last.strip()}"
+    kept = [w for w in name.split() if w.strip(".").casefold() not in TITLES] or name.split()
+    text = " ".join(kept)
+    return text.title() if text.isupper() or text.islower() else text
 
 
 def _listed(names: Iterable[str], limit: int = 4) -> str:
@@ -154,6 +172,8 @@ class _Paper:
         self.blood_group = first("patient_blood_group")
         self.phone = first("patient_phone")
         self.address = first("patient_address")
+        self.emergency_contact = first("emergency_contact")
+        self.emergency_phone = first("emergency_phone")
         self.facility = first("facility")
         self.doctor = first("doctor")
 
@@ -217,6 +237,7 @@ class Organizer:
         lab_results = self._lab_results(papers)
         conditions = self._conditions(papers)
         self._check_allergies(allergies, medications)
+        self._check_advice(papers, medications)
         self._check_missing_details(papers)
         self._check_unclear(papers)
 
@@ -298,12 +319,14 @@ class Organizer:
                 [p.id for p in papers if p.birth_date], "birth", *sorted(births),
             )  # fmt: skip
         found = PatientProfile(
-            full_name=max((p.patient_name for p in papers if p.patient_name), key=len, default=None),
+            full_name=common(tidy_name(p.patient_name) for p in papers if p.patient_name),
             date_of_birth=common(p.birth_date for p in papers),
             sex=common(p.sex for p in papers) or "unknown",
             blood_group=common(p.blood_group for p in papers) if len(groups) <= 1 else None,
             phone=common(p.phone for p in papers),
             address=common(p.address for p in papers),
+            emergency_contact=common(p.emergency_contact for p in papers),
+            emergency_phone=common(p.emergency_phone for p in papers),
         )
         typed = {k: v for k, v in self.edits.model_dump().items() if v not in (None, "", "unknown")}
         return PatientProfile(**(found.model_dump() | typed))
@@ -367,15 +390,7 @@ class Organizer:
     # --- Medicines --------------------------------------------------------
 
     def _is_current(self, medicine: MedicationRecord) -> bool:
-        end = self._end(medicine)
-        return medicine.status != "stopped" and (end is None or end >= self.today)
-
-    @staticmethod
-    def _end(medicine: MedicationRecord) -> date | None:
-        """When the course ends, if the paper says how long it lasts."""
-        start = medicine.start_date or medicine.recorded_date
-        days = days_of(medicine.duration)
-        return medicine.end_date or (start + timedelta(days=days) if start and days else None)
+        return is_current(medicine, self.today)
 
     def _medications(self, papers: list[_Paper]) -> list[MedicationRecord]:
         found: list[MedicationRecord] = []
@@ -383,11 +398,12 @@ class Organizer:
             for page in paper.pages:
                 for m in page.reading.medications if page.reading else []:
                     start, end = parse_date(m.start_date), parse_date(m.end_date)
-                    notes = [t for t in (m.timing, m.instructions) if t]
+                    frequency = m.frequency or (m.timing if times_a_day(m.timing) else None)
+                    notes = [t for t in (m.timing, m.instructions) if t and t != frequency]
                     found.append(
                         MedicationRecord(
                             name=m.name, generic_name=m.generic_name, generic_is_printed=m.generic_is_printed,
-                            dose=m.dose, frequency=m.frequency, duration=m.duration,
+                            dose=m.dose, frequency=frequency, duration=m.duration,
                             instructions="; ".join(notes) or None, status=m.status, recorded_date=paper.date,
                             start_date=start, end_date=None if start and end and end < start else end,
                             prescriber=paper.doctor, confidence=m.confidence,
@@ -422,7 +438,8 @@ class Organizer:
             return one == other or SequenceMatcher(None, one, other).ratio() >= 0.88
 
         def agree(a: MedicationRecord, b: MedicationRecord) -> bool:
-            return all(x == y or None in (x, y) for x, y in zip(self._regimen(a), self._regimen(b), strict=True))
+            (strength, times), (other_strength, other_times) = self._regimen(a), self._regimen(b)
+            return same_strength(strength, other_strength) and (times == other_times or None in (times, other_times))
 
         newest_first = sorted(medicines, key=lambda m: m.recorded_date or date.min, reverse=True)
         merged: list[MedicationRecord] = []
@@ -452,9 +469,9 @@ class Organizer:
         current = [m for m in medicines if self._is_current(m)]
         if len(current) < 2:
             return
-        regimens = {self._regimen(m) for m in current}
-        strengths = {r[0] for r in regimens if r[0]}
-        times = {r[1] for r in regimens if r[1]}
+        regimens = [self._regimen(m) for m in current]
+        strengths_differ = any(not same_strength(a[0], b[0]) for a, b in combinations(regimens, 2))
+        times_differ = len({r[1] for r in regimens if r[1]}) > 1
 
         def describe(m: MedicationRecord) -> str:
             details = " ".join(t for t in (m.dose, m.frequency) if t) or "no dose written"
@@ -463,7 +480,9 @@ class Organizer:
         entries = "; ".join(describe(m) for m in current)
         ids = [m.id for m in current]
         name = " + ".join(ingredients)
-        if len(strengths) > 1 or len(times) > 1:
+        # Painkillers taken "as needed" from two boxes are a doubling risk, not a changed prescription.
+        as_needed = any(r[1] == "as needed" for r in regimens)
+        if (strengths_differ or times_differ) and not as_needed:
             kind = "dose_conflict"
             message = f"Your papers do not agree on how to take {name}: {entries}. Which one do you take now?"
         else:
@@ -587,6 +606,25 @@ class Organizer:
 
     # --- Things a person should look at --------------------------------------
 
+    def _check_advice(self, papers: list[_Paper], medicines: list[MedicationRecord]) -> None:
+        """One doctor wrote 'avoid NSAIDs', and another one prescribed naproxen."""
+        for paper in papers:
+            for advice in (a for r in paper.readings for a in r.advice):
+                warned = re.search(r"\b(?:avoid|do not take|don't take|no more)\b(.*)", advice, re.IGNORECASE)
+                family = family_of_allergy(warned[1]) if warned else None
+                for medicine in medicines if family else []:
+                    if any(s.upload_id == paper.id for s in medicine.sources) or not self._is_current(medicine):
+                        continue
+                    if any(family in families_of(i) for i in ingredients_of(medicine.name, medicine.generic_name)):
+                        self.flag(
+                            "other", "warning",
+                            f"'{paper.file_name}' says: \"{advice}\" But {medicine.name}, from another paper, is an "
+                            f"{family}. Ask a doctor or pharmacist about this.".replace("is an sulfa", "is a sulfa")
+                            .replace("is an penicillin", "is a penicillin").replace("is an cephalo", "is a cephalo")
+                            .replace("is an macro", "is a macro").replace("is an fluoro", "is a fluoro"),
+                            [medicine.id, paper.id], "advice", family, medicine.id, paper.id,
+                        )  # fmt: skip
+
     def _check_missing_details(self, papers: list[_Paper]) -> None:
         for paper in papers:
             facts = [r for r in paper.readings if r.medications or r.lab_results or r.conditions]
@@ -601,7 +639,8 @@ class Organizer:
                 m.name
                 for r in paper.readings
                 for m in r.medications
-                if m.status != "stopped" and not (m.frequency and (m.dose or strength_of(m.name, m.generic_name)))
+                if m.status != "stopped"
+                and not ((m.frequency or times_a_day(m.timing)) and (m.dose or strength_of(m.name, m.generic_name)))
             ]
             if vague:
                 self.flag(

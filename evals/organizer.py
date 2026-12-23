@@ -81,6 +81,13 @@ def plants(patient: Patient) -> dict[str, tuple[list[PageResult], str | None]]:
         "someone else's paper": ([
             extra("other", patient_name="Zubeida Qureshi", medications=[medicine("Colchicine", "0.5 mg", "OD")])],
             "identity_mismatch"),
+        "relative with the same surname": ([
+            extra("mine", patient_name="{0} {2}. {1}".format(patient.name.split()[0], patient.name.split()[-1], "Q")),
+            extra("other", patient_name=f"Mr. Quentin {patient.name.split()[-1]}",
+                  medications=[medicine("Colchicine", "0.5 mg", "OD")])], "identity_mismatch"),
+        "refill medicine, new dose": ([
+            extra("rx-1", TODAY - timedelta(days=130), **who, medications=[medicine("Tenepride 20", None, "1-0-0", generic_name="Teneligliptin", duration="3 months")]),
+            extra("rx-2", **who, medications=[medicine("Teneligliptin 40 mg", None, "OD", duration="3 months")])], "dose_conflict"),
         "paper without a date": ([
             extra("undated", None, **who, medications=[medicine("Colchicine", "0.5 mg", "OD")])], "missing_info"),
         "two labs disagree": ([

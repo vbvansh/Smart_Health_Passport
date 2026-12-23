@@ -14,6 +14,8 @@ def reading(**changes) -> PageReading:
         patient_blood_group=None,
         patient_phone=None,
         patient_address=None,
+        emergency_contact=None,
+        emergency_phone=None,
         facility=None,
         doctor=None,
         no_known_allergies=False,

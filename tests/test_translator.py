@@ -30,6 +30,8 @@ PASSPORT = organize(
             lab_results=[lab("HbA1c", "8.1", "%", reference_range="4.0-5.6")])),
         PageResult(upload_id="b", file_name="b.jpg", reading=reading(
             document_date="2026-05-10", lab_results=[lab("HbA1c", "7.2", "%", reference_range="4.0-5.6")])),
+        PageResult(upload_id="c", file_name="scan of Ravi.jpg", reading=reading(document_date="2026-05-10", patient_name="Ravi Kumar")),
+        PageResult(upload_id="d", file_name="meera slip.jpg", reading=reading(medications=[medicine("Folvite", "5 mg", "OD")])),
     ],
     edits=PatientProfile(date_of_birth=date(1970, 3, 1), address="12 Lake Road"),
     today=TODAY,
@@ -43,8 +45,8 @@ def summary(text: str) -> PlainSummary:
 class TestExplanations(unittest.TestCase):
     def test_identity_is_never_sent_to_the_ai(self) -> None:
         facts = facts_as_text(PASSPORT, TODAY)
-        for private in ("Meera", "Iyer", "98450", "Lake Road", "1970"):
-            self.assertNotIn(private, facts)
+        for private in ("meera", "iyer", "98450", "lake road", "1970", "ravi", "kumar"):
+            self.assertNotIn(private, facts.casefold())
         self.assertIn("56 years", facts)
 
     def test_finished_courses_are_not_called_current(self) -> None:
@@ -66,7 +68,7 @@ class TestExplanations(unittest.TestCase):
 
     def test_plain_version_is_used_if_the_ai_keeps_failing_or_is_off(self) -> None:
         stubborn = FakeAI(summary("It is 9.4."), summary("It is 9.4."))
-        self.assertIn("1 current medicines", explain(stubborn, PASSPORT, today=TODAY).overview)
+        self.assertIn("2 current medicines", explain(stubborn, PASSPORT, today=TODAY).overview)
         off = FakeAI(AIUnavailable("off"))
         self.assertIn("Type 2 diabetes", summarise_for_doctor(off, PASSPORT, TODAY))
 
@@ -81,7 +83,7 @@ class TestBrief(unittest.TestCase):
         text = summarise_for_doctor(FakeAI(BriefSummary(summary="56-year-old with type 2 diabetes.")), PASSPORT, TODAY)
         brief = build_brief(PASSPORT, text, TODAY)
         self.assertEqual([a.text for a in brief.allergies], ["Penicillin"])
-        self.assertEqual([m.text for m in brief.medicines], ["Metformin"])
+        self.assertEqual([m.text for m in brief.medicines], ["Metformin", "Folvite"])
         self.assertEqual(brief.results[0].text, "HbA1c: 7.2 %")
         self.assertIn("8.1 → 7.2", brief.trends[0].text)
 

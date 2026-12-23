@@ -1,0 +1,1055 @@
+{
+ "pages": [
+  {
+   "upload_id": "01-family-doctor-feb.jpg",
+   "file_name": "01-family-doctor-feb.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "prescription",
+    "is_medical": true,
+    "document_date": "2026-02-14",
+    "patient_name": "Mrs. Meera Iyer",
+    "patient_date_of_birth": null,
+    "patient_sex": "female",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Sunrise Clinic",
+    "doctor": "Dr. Anand Rao",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Tab Glycomet 500 mg 1-0-1 after food to continue",
+      "confidence": "high",
+      "name": "Glycomet 500 mg",
+      "generic_name": "Metformin 500 mg",
+      "generic_is_printed": false,
+      "dose": "500 mg",
+      "frequency": "1-0-1",
+      "timing": "after food",
+      "duration": null,
+      "instructions": "to continue",
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Tab Telma 40 1-0-0 morning to continue",
+      "confidence": "high",
+      "name": "Telma 40",
+      "generic_name": "Telmisartan",
+      "generic_is_printed": false,
+      "dose": null,
+      "frequency": "1-0-0",
+      "timing": "morning",
+      "duration": null,
+      "instructions": "to continue",
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "BP 150/94",
+      "confidence": "high",
+      "test_name": "BP",
+      "value": "150/94",
+      "unit": null,
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     },
+     {
+      "raw_quote": "Wt 71 kg",
+      "confidence": "high",
+      "test_name": "Wt",
+      "value": "71",
+      "unit": "kg",
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     }
+    ],
+    "conditions": [
+     {
+      "raw_quote": "Type 2 diabetes",
+      "confidence": "high",
+      "name": "Type 2 diabetes",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     },
+     {
+      "raw_quote": "Hypertension",
+      "confidence": "high",
+      "name": "Hypertension",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     }
+    ],
+    "ordered_tests": [
+     "HbA1c after 3 months"
+    ],
+    "advice": [
+     "Walk 30 min daily."
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "02-blood-test-feb.pdf",
+   "file_name": "02-blood-test-feb.pdf",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-02-12",
+    "patient_name": "Mrs. Meera Iyer",
+    "patient_date_of_birth": "1972-04-12",
+    "patient_sex": "female",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "CityCare Diagnostics",
+    "doctor": "Dr. Anand Rao",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "HbA1c (Glycosylated Hemoglobin) 8.4 H % 4.0 - 5.6",
+      "confidence": "high",
+      "test_name": "HbA1c (Glycosylated Hemoglobin)",
+      "value": "8.4",
+      "unit": "%",
+      "reference_range": "4.0 - 5.6",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Fasting Blood Sugar 168 H mg/dL 70 - 100",
+      "confidence": "high",
+      "test_name": "Fasting Blood Sugar",
+      "value": "168",
+      "unit": "mg/dL",
+      "reference_range": "70 - 100",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Creatinine 0.9 mg/dL 0.6 - 1.1",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "0.9",
+      "unit": "mg/dL",
+      "reference_range": "0.6 - 1.1",
+      "flag": "unknown",
+      "panel": "Kidney",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Total Cholesterol 228 H mg/dL < 200",
+      "confidence": "high",
+      "test_name": "Total Cholesterol",
+      "value": "228",
+      "unit": "mg/dL",
+      "reference_range": "< 200",
+      "flag": "high",
+      "panel": "Lipid Profile",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "LDL Cholesterol 142 H mg/dL < 100",
+      "confidence": "high",
+      "test_name": "LDL Cholesterol",
+      "value": "142",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "flag": "high",
+      "panel": "Lipid Profile",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Triglycerides 188 H mg/dL < 150",
+      "confidence": "high",
+      "test_name": "Triglycerides",
+      "value": "188",
+      "unit": "mg/dL",
+      "reference_range": "< 150",
+      "flag": "high",
+      "panel": "Lipid Profile",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Hemoglobin 11.2 L g/dL 12.0 - 15.0",
+      "confidence": "high",
+      "test_name": "Hemoglobin",
+      "value": "11.2",
+      "unit": "g/dL",
+      "reference_range": "12.0 - 15.0",
+      "flag": "low",
+      "panel": "Blood Count",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "TSH 3.1 uIU/mL 0.4 - 4.5",
+      "confidence": "high",
+      "test_name": "TSH",
+      "value": "3.1",
+      "unit": "uIU/mL",
+      "reference_range": "0.4 - 4.5",
+      "flag": "unknown",
+      "panel": "Thyroid",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "03-diabetes-specialist-aug.pdf",
+   "file_name": "03-diabetes-specialist-aug.pdf",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "prescription",
+    "is_medical": true,
+    "document_date": "2026-08-20",
+    "patient_name": "Meera S. Iyer",
+    "patient_date_of_birth": "1972-04-12",
+    "patient_sex": "unknown",
+    "patient_blood_group": "B+",
+    "patient_phone": "+91 98450 00000",
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Lotus Diabetes & Endocrine Centre",
+    "doctor": "Dr. Kavita Menon",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Metformin SR 1000 mg 1 tablet 1-0-1 after food 3 months",
+      "confidence": "high",
+      "name": "Metformin SR 1000 mg",
+      "generic_name": "Metformin 1000 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": "1-0-1",
+      "timing": "after food",
+      "duration": "3 months",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Atorva 10 1 tablet 0-0-1 bedtime to continue",
+      "confidence": "high",
+      "name": "Atorva 10",
+      "generic_name": "Atorvastatin 10 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": "0-0-1",
+      "timing": "bedtime",
+      "duration": "to continue",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "D-Rise 60K 1 capsule once a week after lunch 8 weeks",
+      "confidence": "high",
+      "name": "D-Rise 60K",
+      "generic_name": "Cholecalciferol 60000 IU",
+      "generic_is_printed": true,
+      "dose": "1 capsule",
+      "frequency": "once a week",
+      "timing": "after lunch",
+      "duration": "8 weeks",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "BP 138/86 mmHg",
+      "confidence": "high",
+      "test_name": "BP",
+      "value": "138/86",
+      "unit": "mmHg",
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     },
+     {
+      "raw_quote": "Weight 69 kg",
+      "confidence": "high",
+      "test_name": "Weight",
+      "value": "69",
+      "unit": "kg",
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     }
+    ],
+    "conditions": [
+     {
+      "raw_quote": "Type 2 diabetes mellitus",
+      "confidence": "high",
+      "name": "Type 2 diabetes mellitus",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     },
+     {
+      "raw_quote": "Dyslipidemia",
+      "confidence": "high",
+      "name": "Dyslipidemia",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     },
+     {
+      "raw_quote": "Vitamin D deficiency",
+      "confidence": "high",
+      "name": "Vitamin D deficiency",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     }
+    ],
+    "ordered_tests": [
+     "HbA1c",
+     "lipid profile"
+    ],
+    "advice": [
+     "Repeat HbA1c and lipid profile in December.",
+     "Eye check-up once a year."
+    ]
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "04-blood-test-aug.pdf",
+   "file_name": "04-blood-test-aug.pdf",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-08-17",
+    "patient_name": "Mrs. Meera Iyer",
+    "patient_date_of_birth": "1972-04-12",
+    "patient_sex": "female",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "CityCare Diagnostics",
+    "doctor": "Dr. Anand Rao",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "HbA1c (Glycosylated Hemoglobin) 7.6 H % 4.0 - 5.6",
+      "confidence": "high",
+      "test_name": "HbA1c (Glycosylated Hemoglobin)",
+      "value": "7.6",
+      "unit": "%",
+      "reference_range": "4.0 - 5.6",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Fasting Blood Sugar 139 H mg/dL 70 - 100",
+      "confidence": "high",
+      "test_name": "Fasting Blood Sugar",
+      "value": "139",
+      "unit": "mg/dL",
+      "reference_range": "70 - 100",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Creatinine 1.0 mg/dL 0.6 - 1.1",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "1.0",
+      "unit": "mg/dL",
+      "reference_range": "0.6 - 1.1",
+      "flag": "unknown",
+      "panel": "Kidney",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "LDL Cholesterol 131 H mg/dL < 100",
+      "confidence": "high",
+      "test_name": "LDL Cholesterol",
+      "value": "131",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "flag": "high",
+      "panel": "Lipid Profile",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Hemoglobin 11.6 L g/dL 12.0 - 15.0",
+      "confidence": "high",
+      "test_name": "Hemoglobin",
+      "value": "11.6",
+      "unit": "g/dL",
+      "reference_range": "12.0 - 15.0",
+      "flag": "low",
+      "panel": "Blood Count",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Vitamin D (25-OH) 18 L ng/mL 30 - 100",
+      "confidence": "high",
+      "test_name": "Vitamin D (25-OH)",
+      "value": "18",
+      "unit": "ng/mL",
+      "reference_range": "30 - 100",
+      "flag": "low",
+      "panel": "Vitamins",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "05-blood-test-dec.jpg",
+   "file_name": "05-blood-test-dec.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-12-10",
+    "patient_name": "Mrs. Meera Iyer",
+    "patient_date_of_birth": "1972-04-12",
+    "patient_sex": "female",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "CityCare Diagnostics",
+    "doctor": "Dr. Anand Rao",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "HbA1c (Glycosylated Hemoglobin) 7.1 H % 4.0 - 5.6",
+      "confidence": "high",
+      "test_name": "HbA1c (Glycosylated Hemoglobin)",
+      "value": "7.1",
+      "unit": "%",
+      "reference_range": "4.0 - 5.6",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Fasting Blood Sugar 124 H mg/dL 70 - 100",
+      "confidence": "high",
+      "test_name": "Fasting Blood Sugar",
+      "value": "124",
+      "unit": "mg/dL",
+      "reference_range": "70 - 100",
+      "flag": "high",
+      "panel": "Diabetes",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Creatinine 1.0 mg/dL 0.6 - 1.1",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "1.0",
+      "unit": "mg/dL",
+      "reference_range": "0.6 - 1.1",
+      "flag": "unknown",
+      "panel": "Kidney",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "LDL Cholesterol 92 mg/dL < 100",
+      "confidence": "high",
+      "test_name": "LDL Cholesterol",
+      "value": "92",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "flag": "unknown",
+      "panel": "Lipid Profile",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Hemoglobin 11.9 L g/dL 12.0 - 15.0",
+      "confidence": "high",
+      "test_name": "Hemoglobin",
+      "value": "11.9",
+      "unit": "g/dL",
+      "reference_range": "12.0 - 15.0",
+      "flag": "low",
+      "panel": "Blood Count",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Vitamin D (25-OH) 34 ng/mL 30 - 100",
+      "confidence": "high",
+      "test_name": "Vitamin D (25-OH)",
+      "value": "34",
+      "unit": "ng/mL",
+      "reference_range": "30 - 100",
+      "flag": "unknown",
+      "panel": "Vitamins",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "06-dentist-dec.jpg",
+   "file_name": "06-dentist-dec.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "prescription",
+    "is_medical": true,
+    "document_date": "2026-12-22",
+    "patient_name": "Meera Iyer",
+    "patient_date_of_birth": null,
+    "patient_sex": "female",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Bright Smile Dental Care",
+    "doctor": "Dr. Farhan Ali",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Tab Moxikind-CV 625 1-0-1 after food 5 days",
+      "confidence": "high",
+      "name": "Moxikind-CV 625",
+      "generic_name": "Amoxicillin + Clavulanic acid",
+      "generic_is_printed": false,
+      "dose": null,
+      "frequency": "1-0-1",
+      "timing": "after food",
+      "duration": "5 days",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Tab Dolo 650 SOS for pain 5 days",
+      "confidence": "high",
+      "name": "Dolo 650",
+      "generic_name": "Paracetamol",
+      "generic_is_printed": false,
+      "dose": null,
+      "frequency": "SOS",
+      "timing": null,
+      "duration": "5 days",
+      "instructions": "for pain",
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [
+     {
+      "raw_quote": "Dental abscess, lower left",
+      "confidence": "high",
+      "name": "Dental abscess",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": "lower left"
+     }
+    ],
+    "ordered_tests": [],
+    "advice": [
+     "Warm salt water rinse.",
+     "Review after 5 days."
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "07-tablet-box.jpg",
+   "file_name": "07-tablet-box.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "pill_bottle",
+    "is_medical": true,
+    "document_date": null,
+    "patient_name": null,
+    "patient_date_of_birth": null,
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": null,
+    "doctor": null,
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Crocin Advance Paracetamol Tablets IP 500 mg Adults: 1 to 2 tablets, 3 times a day as needed",
+      "confidence": "high",
+      "name": "Crocin Advance",
+      "generic_name": "Paracetamol 500 mg",
+      "generic_is_printed": true,
+      "dose": "1 to 2 tablets",
+      "frequency": "3 times a day as needed",
+      "timing": null,
+      "duration": null,
+      "instructions": "Adults; do not take with other medicines containing paracetamol",
+      "status": "unknown",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Do not take with other medicines containing paracetamol"
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "08-undated-slip.jpg",
+   "file_name": "08-undated-slip.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "prescription",
+    "is_medical": true,
+    "document_date": null,
+    "patient_name": "Meera Iyer",
+    "patient_date_of_birth": null,
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Shanti Nursing Home",
+    "doctor": "Dr. R. Pillai",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Tab Shelcal 500 0-1-0 after lunch",
+      "confidence": "high",
+      "name": "Shelcal 500",
+      "generic_name": "Calcium carbonate + Cholecalciferol",
+      "generic_is_printed": false,
+      "dose": null,
+      "frequency": "0-1-0",
+      "timing": "after lunch",
+      "duration": null,
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Cap Autrin 1-0-0",
+      "confidence": "high",
+      "name": "Autrin",
+      "generic_name": null,
+      "generic_is_printed": false,
+      "dose": null,
+      "frequency": "1-0-0",
+      "timing": null,
+      "duration": null,
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": []
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "09-my-notes.txt",
+   "file_name": "09-my-notes.txt",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "patient_note",
+    "is_medical": true,
+    "document_date": null,
+    "patient_name": null,
+    "patient_date_of_birth": null,
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": null,
+    "doctor": null,
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [
+     {
+      "raw_quote": "I am allergic to penicillin. In 2015 I got an itchy rash and my lips swelled up after an injection.",
+      "confidence": "high",
+      "substance": "penicillin",
+      "reaction": "itchy rash and lips swelled up",
+      "severity": "unknown"
+     }
+    ],
+    "lab_results": [],
+    "conditions": [
+     {
+      "raw_quote": "My father had a heart attack at 58.",
+      "confidence": "high",
+      "name": "Family history of heart attack",
+      "kind": "history",
+      "status": "unknown",
+      "notes": "Father had a heart attack at 58."
+     },
+     {
+      "raw_quote": "I had my gall bladder removed in 2011.",
+      "confidence": "high",
+      "name": "Gall bladder removal",
+      "kind": "history",
+      "status": "unknown",
+      "notes": "2011"
+     },
+     {
+      "raw_quote": "Lately I feel dizzy when I stand up quickly.",
+      "confidence": "high",
+      "name": "Dizziness when standing up quickly",
+      "kind": "symptom",
+      "status": "active",
+      "notes": null
+     }
+    ],
+    "ordered_tests": [],
+    "advice": []
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "10-blood-test-husband.jpg",
+   "file_name": "10-blood-test-husband.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-12-10",
+    "patient_name": "Mr. Suresh Iyer",
+    "patient_date_of_birth": "1968-09-03",
+    "patient_sex": "male",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "CityCare Diagnostics",
+    "doctor": "Dr. Anand Rao",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "Creatinine 1.6 H mg/dL 0.7 - 1.3",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "1.6",
+      "unit": "mg/dL",
+      "reference_range": "0.7 - 1.3",
+      "flag": "high",
+      "panel": "Kidney",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Uric Acid 8.2 H mg/dL 3.5 - 7.2",
+      "confidence": "high",
+      "test_name": "Uric Acid",
+      "value": "8.2",
+      "unit": "mg/dL",
+      "reference_range": "3.5 - 7.2",
+      "flag": "high",
+      "panel": "Kidney",
+      "specimen": "Serum / EDTA blood",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  }
+ ],
+ "summary": "54-year-old woman with a lower-left dental abscess, type 2 diabetes, dyslipidemia, vitamin D deficiency, hypertension and dizziness on standing; HbA1c, fasting glucose and LDL have fallen, while hemoglobin and vitamin D have risen. Urgent medication review is needed: the recent amoxicillin prescription conflicts with a reported penicillin allergy involving an itchy rash and lip swelling; metformin and paracetamol regimens also need reconciliation, as does overlapping vitamin D. Confirm whether the undated slip remains current and clarify Autrin dosing; the husband’s blood-test paper remains excluded pending confirmation of ownership.",
+ "explanations": {
+  "en": {
+   "overview": "Your papers list a penicillin allergy and a medicine from the penicillin family. Please check with a doctor or pharmacist before taking Moxikind-CV. Some medicine instructions and the ownership of a blood test paper also need checking.",
+   "medicines": [
+    {
+     "title": "Dolo 650",
+     "explanation": "This contains paracetamol and is used for pain. The paper says to take it as needed for 5 days."
+    },
+    {
+     "title": "Moxikind-CV 625",
+     "explanation": "This is an antibiotic, a medicine used for infections. The paper says to take it morning and evening after food for 5 days, but it contains amoxicillin from the penicillin family; check with a doctor or pharmacist before taking it because of your listed allergy."
+    },
+    {
+     "title": "Atorva 10",
+     "explanation": "This is used to lower cholesterol, a type of fat in the blood. The paper says to continue 1 tablet at bedtime."
+    },
+    {
+     "title": "D-Rise 60K",
+     "explanation": "This is a vitamin D supplement. The paper says to take 1 capsule once a week after lunch for 8 weeks; it needs checking because Shelcal also contains vitamin D."
+    },
+    {
+     "title": "Metformin SR 1000 mg",
+     "explanation": "This is used for diabetes. The paper says 1 tablet morning and evening after food for 3 months, but the instructions differ from the Glycomet paper."
+    },
+    {
+     "title": "Glycomet 500 mg",
+     "explanation": "This also contains metformin and is used for diabetes. The paper says 500 mg morning and evening after food and to continue; check which metformin instructions apply now."
+    },
+    {
+     "title": "Telma 40",
+     "explanation": "This is used for high blood pressure. The paper says to take it in the morning and continue."
+    },
+    {
+     "title": "Autrin",
+     "explanation": "The papers list it for the morning, but an undated slip does not clearly say the amount or how often to take it. Please check the instructions."
+    },
+    {
+     "title": "Crocin Advance",
+     "explanation": "This contains paracetamol and is used for pain. The paper says 1 to 2 tablets 3 times a day as needed and says not to take it with other medicines containing paracetamol, such as Dolo."
+    },
+    {
+     "title": "Shelcal 500",
+     "explanation": "This contains calcium and vitamin D. The paper says to take it after lunch; check its use alongside D-Rise."
+    }
+   ],
+   "results": [
+    {
+     "title": "Blood sugar",
+     "explanation": "Your fasting glucose fell from 168 to 124 mg/dL, but remains above the listed range. Your HbA1c, a measure of blood sugar over time, fell from 8.4% to 7.1% and is also above range."
+    },
+    {
+     "title": "Hemoglobin",
+     "explanation": "Hemoglobin helps carry oxygen in your blood. It rose from 11.2 to 11.9 g/dL but remains just below the listed range."
+    },
+    {
+     "title": "Blood fats",
+     "explanation": "Total cholesterol was 228 mg/dL and triglycerides, another type of blood fat, were 188 mg/dL; both were above their listed ranges. LDL cholesterol fell from 142 to 92 mg/dL, within its latest listed range."
+    },
+    {
+     "title": "Kidney blood test",
+     "explanation": "Creatinine, a blood test used to check kidney function, rose from 0.9 to 1.0 mg/dL and stayed at 1.0 on the latest test. The latest value was within the listed range."
+    },
+    {
+     "title": "Vitamin D and weight",
+     "explanation": "Vitamin D rose from 18 to 34 ng/mL, within the latest listed range. Weight was recorded as 71 kg and then 69 kg."
+    }
+   ],
+   "questions_for_doctor": [
+    "Given my penicillin allergy and past itchy rash and lip swelling, what should I do about Moxikind-CV?",
+    "Does the blood test paper named 10-blood-test-husband.jpg belong to me? Its facts were left out until this is confirmed.",
+    "Which metformin instructions apply now, and which paracetamol medicine should I use?",
+    "Do I still need D-Rise and Shelcal together, and is the undated slip still current? What are the correct Autrin instructions?",
+    "What do my results and dizziness when standing up quickly mean for my care?"
+   ]
+  },
+  "hi": {
+   "overview": "आपके कागज़ों में पेनिसिलिन से एलर्जी और उसी परिवार की एक दवा, Moxikind-CV, दोनों दर्ज हैं। इसे लेने से पहले डॉक्टर या फार्मासिस्ट से तुरंत जाँच कराएँ। कुछ दवाओं की जानकारी अलग-अलग पर्चों में मेल नहीं खाती और एक जाँच की रिपोर्ट पर किसी दूसरे व्यक्ति का नाम है।",
+   "medicines": [
+    {
+     "title": "Dolo 650",
+     "explanation": "इसमें पैरासिटामोल है और यह दर्द के लिए है। 2026-12-22 के पर्चे में इसे जरूरत पड़ने पर 5 दिनों के लिए लिखा है।"
+    },
+    {
+     "title": "Moxikind-CV 625",
+     "explanation": "इसमें अमोक्सिसिलिन और क्लैवुलैनिक एसिड हैं; यह संक्रमण के लिए दी जाने वाली दवा है। पर्चे में खाने के बाद सुबह और रात 5 दिनों तक लिखा है, लेकिन अमोक्सिसिलिन पेनिसिलिन परिवार की है। आपकी एलर्जी के कारण इसे लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
+    },
+    {
+     "title": "Atorva 10",
+     "explanation": "इसमें एटोरवास्टेटिन है, जो खून में चर्बी कम करने के लिए इस्तेमाल होती है। पर्चे में 1 गोली रात को सोते समय जारी रखने के लिए लिखा है।"
+    },
+    {
+     "title": "D-Rise 60K",
+     "explanation": "यह विटामिन D की दवा है। पर्चे में 1 कैप्सूल हफ्ते में 1 बार, दोपहर के खाने के बाद, 8 हफ्तों के लिए लिखा है।"
+    },
+    {
+     "title": "Metformin SR 1000 mg",
+     "explanation": "यह खून की शुगर के लिए इस्तेमाल होती है। 2026-08-20 के पर्चे में 1 गोली सुबह और रात खाने के बाद, 3 महीनों के लिए लिखी है।"
+    },
+    {
+     "title": "Glycomet 500 mg",
+     "explanation": "इसमें भी मेटफॉर्मिन है और यह खून की शुगर के लिए इस्तेमाल होती है। 2026-02-14 के पर्चे में 500 mg सुबह और रात खाने के बाद जारी रखने को लिखा है; डॉक्टर से जाँचें कि अब कौन-सा पर्चा लागू है।"
+    },
+    {
+     "title": "Telma 40",
+     "explanation": "इसमें टेल्मिसार्टन है, जो रक्तचाप के लिए इस्तेमाल होती है। पर्चे में इसे सुबह जारी रखने के लिए लिखा है।"
+    },
+    {
+     "title": "Autrin",
+     "explanation": "रिकॉर्ड में इसे सुबह के लिए लिखा है, लेकिन बिना तारीख वाले पर्चे में इसकी मात्रा और कितनी बार लेना है, साफ नहीं है। डॉक्टर से इसकी पुष्टि करें।"
+    },
+    {
+     "title": "Crocin Advance",
+     "explanation": "इसमें पैरासिटामोल 500 mg है और यह दर्द के लिए इस्तेमाल होती है। पर्चे में जरूरत पड़ने पर 1 से 2 गोलियाँ दिन में 3 बार लिखी हैं और दूसरी पैरासिटामोल वाली दवा के साथ न लेने को कहा है; Dolo में भी पैरासिटामोल है।"
+    },
+    {
+     "title": "Shelcal 500",
+     "explanation": "इसमें कैल्शियम और विटामिन D है। पर्चे में इसे दोपहर के खाने के बाद लिखा है; D-Rise में भी विटामिन D है, इसलिए दोनों की डॉक्टर से जाँच कराएँ।"
+    }
+   ],
+   "results": [
+    {
+     "title": "शुगर की जाँच",
+     "explanation": "HbA1c, जो पिछले कुछ समय की औसत शुगर दिखाता है, 8.4% से घटकर 7.1% हुआ है, लेकिन अभी बताई गई सीमा से ऊपर है। खाली पेट शुगर भी 168 से घटकर 124 mg/dL हुई है, लेकिन यह भी सीमा से ऊपर है।"
+    },
+    {
+     "title": "हीमोग्लोबिन",
+     "explanation": "हीमोग्लोबिन खून में ऑक्सीजन ले जाने में मदद करता है। यह 11.2 से बढ़कर 11.9 g/dL हुआ है, लेकिन अभी बताई गई सीमा से थोड़ा नीचे है।"
+    },
+    {
+     "title": "खून में चर्बी",
+     "explanation": "2026-02-12 को कुल कोलेस्ट्रॉल 228 और ट्राइग्लिसराइड्स 188 mg/dL थे, दोनों बताई गई सीमा से ऊपर थे। LDL कोलेस्ट्रॉल 142 से घटकर 92 mg/dL हुआ है और ताजा नतीजा बताई गई सीमा में है।"
+    },
+    {
+     "title": "किडनी की जाँच",
+     "explanation": "क्रिएटिनिन, जो किडनी की जाँच में काम आता है, 0.9 से बढ़कर 1 mg/dL हुआ और फिर 1 पर रहा। ताजा नतीजा बताई गई सीमा में है।"
+    },
+    {
+     "title": "विटामिन D और वजन",
+     "explanation": "विटामिन D 18 से बढ़कर 34 ng/mL हुआ है और ताजा नतीजा बताई गई सीमा में है। वजन 71 से 69 kg रहा है।"
+    }
+   ],
+   "questions_for_doctor": [
+    "पेनिसिलिन से खुजली वाला दाना और होंठों में सूजन हुई थी। Moxikind-CV के बारे में मेरे लिए क्या उचित है?",
+    "Mr. Suresh Iyer के नाम वाली रक्त जाँच की रिपोर्ट क्या मेरी है? बिना तारीख वाली पर्ची क्या अब भी लागू है?",
+    "Metformin SR 1000 mg और Glycomet 500 mg के अलग-अलग पर्चों में से अब कौन-सा लागू है?",
+    "Dolo और Crocin दोनों में पैरासिटामोल है; दर्द के लिए कौन-सी जानकारी लागू है? D-Rise और Shelcal में विटामिन D की मात्रा भी क्या जाँची जा सकती है?",
+    "Autrin की मात्रा और उसे कितनी बार लेना है? जल्दी खड़े होने पर चक्कर आने और जाँच के नतीजों के बारे में भी क्या करना चाहिए?"
+   ]
+  }
+ }
+}

@@ -12,6 +12,7 @@ from datetime import date
 from pydantic import BaseModel, Field
 
 from passport.ai import AI, AIUnavailable
+from passport.courses import is_current
 from passport.medicines import BRANDS, FAMILIES, OTHER_INGREDIENTS, SAME_INGREDIENT, clean_name, days_of
 from passport.schema import HealthPassport, LabResultRecord, MedicationRecord
 
@@ -54,13 +55,7 @@ def age_on(birth: date, day: date) -> int:
 
 def current_medicines(passport: HealthPassport, today: date | None = None) -> list[MedicationRecord]:
     """Everything not stopped and not a course that has already finished."""
-    from passport.organizer import Organizer
-
-    today = today or date.today()
-    return [
-        m for m in passport.medications
-        if m.status != "stopped" and ((end := Organizer._end(m)) is None or end >= today)
-    ]  # fmt: skip
+    return [m for m in passport.medications if is_current(m, today or date.today())]
 
 
 def latest_results(passport: HealthPassport) -> list[LabResultRecord]:
@@ -94,8 +89,14 @@ def facts_as_text(passport: HealthPassport, today: date | None = None) -> str:
         points = ", ".join(f"{x.value:g} on {x.date}" for x in t.points[-6:])
         lines.append(f"Trend: {t.test_name} is {t.direction}: {points} {t.unit or ''}")
     for i in passport.flagged_issues:
-        if not i.resolved:
-            lines.append(f"Open point ({i.severity}): {i.message}")
+        if i.resolved:
+            continue
+        message = i.message
+        if i.issue_type == "identity_mismatch":  # This message contains names.
+            message = "One paper seems to belong to another person and is left out until the patient confirms it."
+        for document in passport.documents:  # File names can contain names too.
+            message = message.replace(f"'{document.file_name}'", "One paper")
+        lines.append(f"Open point ({i.severity}): {message}")
     return "\n".join(lines)
 
 

@@ -197,7 +197,7 @@ AMOUNT = re.compile(
 
 
 def strength_of(*texts: str | None) -> tuple[tuple[float, ...], str] | None:
-    """First strength found in the texts, for example ((500.0,), 'mg')."""
+    """First strength found in the texts, for example ((500.0,), 'mg'). An empty unit means none was written."""
     for text in texts:
         found = AMOUNT.search(text or "")
         if not found:
@@ -213,6 +213,9 @@ def strength_of(*texts: str | None) -> tuple[tuple[float, ...], str] | None:
             if unit in TO_MG:
                 return tuple(round(n * TO_MG[unit], 6) for n in numbers), "mg"
             return tuple(numbers), "unit" if unit.startswith("un") or unit == "iu" else unit
+    for text in texts:  # Indian brands often leave the unit out: "Telma 40", "Dolo 650".
+        if found := re.fullmatch(r"[a-z].*?[a-z)]\s*-?(\d{1,4}(?:\.\d+)?)", (text or "").strip(), re.IGNORECASE):
+            return (float(found[1]),), ""
     return None
 
 
@@ -223,6 +226,17 @@ TIMES_A_DAY = [
     (r"\b(bd|bid|b\.?i\.?d|b\.?d|twice|two times|2 times|every 12 hours|q12h|12 hourly|morning and (night|evening))\b", 2),
     (r"\b(od|qd|hs|once|daily|every day|nightly|at night|at bedtime|bedtime|every morning|every 24 hours|morning|night)\b", 1),
 ]  # fmt: skip
+
+
+def same_strength(one: tuple | None, other: tuple | None) -> bool:
+    """Unknown matches anything. 'Telma 40' matches '40 mg', and '625' matches '500/125 mg'."""
+    if one is None or other is None or one == other:
+        return True
+    (numbers, unit), (other_numbers, other_unit) = one, other
+    if unit and other_unit:
+        return False
+    a, b = sum(numbers), sum(other_numbers)
+    return a == b or round(b * 1000, 3) == a or round(a * 1000, 3) == b
 
 
 def times_a_day(frequency: str | None) -> int | str | None:

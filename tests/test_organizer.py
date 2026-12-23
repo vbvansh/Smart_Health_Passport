@@ -3,7 +3,7 @@
 import unittest
 from datetime import date
 
-from passport.organizer import Decision, PageResult, is_same_person, organize
+from passport.organizer import Decision, PageResult, is_same_person, organize, tidy_name
 from passport.schema import PatientProfile
 from tests.fakes import allergy, condition, lab, medicine, reading
 
@@ -70,6 +70,24 @@ class TestMedicines(unittest.TestCase):
             page("b", document_date="2026-06-29", medications=[medicine("Amoxicillin", "250 mg", "TDS", duration="5 days")]),
         )
         self.assertEqual(kinds(passport), [])
+
+    def test_refill_medicine_still_counts_after_three_months(self) -> None:
+        passport = build(
+            page("a", medications=[medicine("Glycomet 500 mg", None, "1-0-1", duration="to continue")]),
+            page("b", document_date="2026-02-10", medications=[medicine("Metformin 1000 mg", None, "1-0-1", duration="3 months")]),
+        )
+        self.assertEqual(kinds(passport), ["dose_conflict"])
+
+    def test_bedtime_counts_as_how_often(self) -> None:
+        passport = build(page("a", medications=[medicine("Atorva 10", None, None, timing="bedtime")]))
+        self.assertEqual((passport.medications[0].frequency, kinds(passport)), ("bedtime", []))
+
+    def test_advice_to_avoid_a_family_is_compared_with_other_papers(self) -> None:
+        passport = build(
+            page("a", advice=["Avoid NSAID pain relievers."]),
+            page("b", document_date="2026-06-28", medications=[medicine("Naproxen 500 mg", None, "BD", duration="7 days")]),
+        )
+        self.assertIn("Avoid NSAID", passport.flagged_issues[0].message)
 
     def test_newer_stop_wins_over_older_prescription(self) -> None:
         passport = build(
@@ -147,6 +165,17 @@ class TestPeopleAndPapers(unittest.TestCase):
         self.assertTrue(is_same_person("M. Iyer", "Meera Iyer"))
         self.assertFalse(is_same_person("Meera Iyer", "Ravi Iyer"))
         self.assertFalse(is_same_person("Meera Iyer", "Meera Nair"))
+        self.assertFalse(is_same_person("Meera S. Iyer", "Mr. Suresh Iyer"))
+        self.assertTrue(is_same_person("Meera S. Iyer", "Meera Sundaram Iyer"))
+        self.assertTrue(is_same_person("Mr K. Klein", "Kyla Klein"))
+        self.assertEqual({tidy_name(n) for n in ("BROOKS, DANIEL", "Mr. Daniel Brooks")}, {"Daniel Brooks"})
+
+    def test_a_relatives_paper_is_not_mixed_in(self) -> None:
+        passport = build(
+            page("a", patient_name="Mrs. Meera Iyer"), page("b", patient_name="Meera S. Iyer"),
+            page("c", patient_name="Mr. Suresh Iyer", lab_results=[lab("Uric acid", "8.2", "mg/dL")]),
+        )  # fmt: skip
+        self.assertEqual((passport.lab_results, kinds(passport)), ([], ["identity_mismatch"]))
 
     def test_someone_elses_paper_is_left_out_until_confirmed(self) -> None:
         pages = [

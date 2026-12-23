@@ -1,0 +1,629 @@
+{
+ "pages": [
+  {
+   "upload_id": "01-hospital-discharge.pdf",
+   "file_name": "01-hospital-discharge.pdf",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "discharge_summary",
+    "is_medical": true,
+    "document_date": "2026-09-03",
+    "patient_name": "Daniel Brooks",
+    "patient_date_of_birth": "1961-07-22",
+    "patient_sex": "male",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Lakeside Community Hospital",
+    "doctor": "Laura Chen, MD",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "Lisinopril 10 mg tablet, take 1 tablet by mouth once daily",
+      "confidence": "high",
+      "name": "Lisinopril 10 mg",
+      "generic_name": "Lisinopril 10 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": "once daily",
+      "timing": null,
+      "duration": null,
+      "instructions": "by mouth",
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Atorvastatin 40 mg tablet, take 1 tablet at bedtime",
+      "confidence": "high",
+      "name": "Atorvastatin 40 mg",
+      "generic_name": "Atorvastatin 40 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": null,
+      "timing": "at bedtime",
+      "duration": null,
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "STOP: Ibuprofen 400 mg",
+      "confidence": "high",
+      "name": "Ibuprofen 400 mg",
+      "generic_name": "Ibuprofen 400 mg",
+      "generic_is_printed": true,
+      "dose": "400 mg",
+      "frequency": null,
+      "timing": null,
+      "duration": null,
+      "instructions": null,
+      "status": "stopped",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [
+     {
+      "raw_quote": "Sulfa drugs (hives, 2009)",
+      "confidence": "high",
+      "substance": "Sulfa drugs",
+      "reaction": "hives",
+      "severity": "unknown"
+     }
+    ],
+    "lab_results": [
+     {
+      "raw_quote": "BP 142/88 mmHg",
+      "confidence": "high",
+      "test_name": "BP",
+      "value": "142/88",
+      "unit": "mmHg",
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     },
+     {
+      "raw_quote": "Pulse 74",
+      "confidence": "high",
+      "test_name": "Pulse",
+      "value": "74",
+      "unit": null,
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     },
+     {
+      "raw_quote": "Weight 92 kg",
+      "confidence": "high",
+      "test_name": "Weight",
+      "value": "92",
+      "unit": "kg",
+      "reference_range": null,
+      "flag": "unknown",
+      "panel": "Vitals",
+      "specimen": null,
+      "test_date": null
+     }
+    ],
+    "conditions": [
+     {
+      "raw_quote": "Hypertensive urgency, resolved",
+      "confidence": "high",
+      "name": "Hypertensive urgency",
+      "kind": "diagnosis",
+      "status": "resolved",
+      "notes": null
+     },
+     {
+      "raw_quote": "Essential hypertension",
+      "confidence": "high",
+      "name": "Essential hypertension",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     },
+     {
+      "raw_quote": "Hyperlipidemia",
+      "confidence": "high",
+      "name": "Hyperlipidemia",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     },
+     {
+      "raw_quote": "Chronic kidney disease stage 3a",
+      "confidence": "high",
+      "name": "Chronic kidney disease stage 3a",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     }
+    ],
+    "ordered_tests": [
+     "Repeat kidney function in 3 months"
+    ],
+    "advice": [
+     "Primary care in 2 weeks.",
+     "Avoid NSAID pain relievers."
+    ]
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "02-pharmacy-bottle-nov.jpg",
+   "file_name": "02-pharmacy-bottle-nov.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "pill_bottle",
+    "is_medical": true,
+    "document_date": "2026-11-02",
+    "patient_name": "BROOKS, DANIEL",
+    "patient_date_of_birth": null,
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "MAPLE STREET PHARMACY",
+    "doctor": "Dr. L. CHEN",
+    "no_known_allergies": false,
+    "medications": [
+     {
+      "raw_quote": "LISINOPRIL 20 MG TABLET TAKE 1 TABLET BY MOUTH ONCE DAILY",
+      "confidence": "high",
+      "name": "LISINOPRIL 20 MG TABLET",
+      "generic_name": "LISINOPRIL 20 MG",
+      "generic_is_printed": true,
+      "dose": "1 TABLET",
+      "frequency": "ONCE DAILY",
+      "timing": null,
+      "duration": null,
+      "instructions": "BY MOUTH; QTY 30; REFILLS 2",
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": []
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "03-lab-results-may.pdf",
+   "file_name": "03-lab-results-may.pdf",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-05-12",
+    "patient_name": "Daniel Brooks",
+    "patient_date_of_birth": "1961-07-22",
+    "patient_sex": "male",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Lakeside Medical Laboratory",
+    "doctor": "Laura Chen, MD",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "Creatinine 1.3 mg/dL 0.7 - 1.3",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "1.3",
+      "unit": "mg/dL",
+      "reference_range": "0.7 - 1.3",
+      "flag": "unknown",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Potassium 4.6 mmol/L 3.5 - 5.1",
+      "confidence": "high",
+      "test_name": "Potassium",
+      "value": "4.6",
+      "unit": "mmol/L",
+      "reference_range": "3.5 - 5.1",
+      "flag": "unknown",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Glucose 101 H mg/dL 70 - 99",
+      "confidence": "high",
+      "test_name": "Glucose",
+      "value": "101",
+      "unit": "mg/dL",
+      "reference_range": "70 - 99",
+      "flag": "high",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "LDL Cholesterol 161 H mg/dL < 100",
+      "confidence": "high",
+      "test_name": "LDL Cholesterol",
+      "value": "161",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "flag": "high",
+      "panel": "Lipid Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "HDL Cholesterol 41 mg/dL > 40",
+      "confidence": "high",
+      "test_name": "HDL Cholesterol",
+      "value": "41",
+      "unit": "mg/dL",
+      "reference_range": "> 40",
+      "flag": "unknown",
+      "panel": "Lipid Panel",
+      "specimen": "Serum",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "04-lab-results-dec.jpg",
+   "file_name": "04-lab-results-dec.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "lab_report",
+    "is_medical": true,
+    "document_date": "2026-12-04",
+    "patient_name": "Daniel Brooks",
+    "patient_date_of_birth": "1961-07-22",
+    "patient_sex": "male",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "Lakeside Medical Laboratory",
+    "doctor": "Laura Chen, MD",
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [
+     {
+      "raw_quote": "Creatinine 1.5 H mg/dL 0.7 - 1.3",
+      "confidence": "high",
+      "test_name": "Creatinine",
+      "value": "1.5",
+      "unit": "mg/dL",
+      "reference_range": "0.7 - 1.3",
+      "flag": "high",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Potassium 5.3 H mmol/L 3.5 - 5.1",
+      "confidence": "high",
+      "test_name": "Potassium",
+      "value": "5.3",
+      "unit": "mmol/L",
+      "reference_range": "3.5 - 5.1",
+      "flag": "high",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "Glucose 97 mg/dL 70 - 99",
+      "confidence": "high",
+      "test_name": "Glucose",
+      "value": "97",
+      "unit": "mg/dL",
+      "reference_range": "70 - 99",
+      "flag": "unknown",
+      "panel": "Metabolic Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "LDL Cholesterol 96 mg/dL < 100",
+      "confidence": "high",
+      "test_name": "LDL Cholesterol",
+      "value": "96",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "flag": "unknown",
+      "panel": "Lipid Panel",
+      "specimen": "Serum",
+      "test_date": null
+     },
+     {
+      "raw_quote": "HDL Cholesterol 43 mg/dL > 40",
+      "confidence": "high",
+      "test_name": "HDL Cholesterol",
+      "value": "43",
+      "unit": "mg/dL",
+      "reference_range": "> 40",
+      "flag": "unknown",
+      "panel": "Lipid Panel",
+      "specimen": "Serum",
+      "test_date": null
+     }
+    ],
+    "conditions": [],
+    "ordered_tests": [],
+    "advice": [
+     "Please discuss these results with your doctor."
+    ]
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "05-urgent-care-dec.jpg",
+   "file_name": "05-urgent-care-dec.jpg",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "prescription",
+    "is_medical": true,
+    "document_date": "2026-12-21",
+    "patient_name": "Daniel Brooks",
+    "patient_date_of_birth": "1961-07-22",
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": null,
+    "patient_address": null,
+    "emergency_contact": null,
+    "emergency_phone": null,
+    "facility": "QuickCare Urgent Care",
+    "doctor": "Peter Novak, PA-C",
+    "no_known_allergies": true,
+    "medications": [
+     {
+      "raw_quote": "Bactrim DS 1 tablet twice daily 7 days Sulfamethoxazole 800 mg + Trimethoprim 160 mg",
+      "confidence": "high",
+      "name": "Bactrim DS",
+      "generic_name": "Sulfamethoxazole 800 mg + Trimethoprim 160 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": "twice daily",
+      "timing": null,
+      "duration": "7 days",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     },
+     {
+      "raw_quote": "Naproxen 500 mg 1 tablet twice daily with food 7 days",
+      "confidence": "high",
+      "name": "Naproxen 500 mg",
+      "generic_name": "Naproxen 500 mg",
+      "generic_is_printed": true,
+      "dose": "1 tablet",
+      "frequency": "twice daily",
+      "timing": "with food",
+      "duration": "7 days",
+      "instructions": null,
+      "status": "active",
+      "start_date": null,
+      "end_date": null
+     }
+    ],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [
+     {
+      "raw_quote": "Skin infection, left forearm",
+      "confidence": "high",
+      "name": "Skin infection, left forearm",
+      "kind": "diagnosis",
+      "status": "active",
+      "notes": null
+     }
+    ],
+    "ordered_tests": [],
+    "advice": []
+   },
+   "has_text": false,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  },
+  {
+   "upload_id": "06-insurance-and-contacts.txt",
+   "file_name": "06-insurance-and-contacts.txt",
+   "page_number": 1,
+   "page_count": 1,
+   "reading": {
+    "document_type": "patient_note",
+    "is_medical": true,
+    "document_date": null,
+    "patient_name": null,
+    "patient_date_of_birth": null,
+    "patient_sex": "unknown",
+    "patient_blood_group": null,
+    "patient_phone": "608-555-0177",
+    "patient_address": "17 Birch Lane, Madison, WI 53703",
+    "emergency_contact": "Karen Brooks (wife)",
+    "emergency_phone": "608-555-0178",
+    "facility": null,
+    "doctor": null,
+    "no_known_allergies": false,
+    "medications": [],
+    "allergies": [],
+    "lab_results": [],
+    "conditions": [
+     {
+      "raw_quote": "I smoked until 2010.",
+      "confidence": "high",
+      "name": "Smoking",
+      "kind": "history",
+      "status": "resolved",
+      "notes": "Smoked until 2010."
+     },
+     {
+      "raw_quote": "Father had a stroke at 70.",
+      "confidence": "high",
+      "name": "Family history of stroke",
+      "kind": "history",
+      "status": "unknown",
+      "notes": "Father had a stroke at 70."
+     }
+    ],
+    "ordered_tests": [],
+    "advice": []
+   },
+   "has_text": true,
+   "missing_quotes": [],
+   "looks": 1,
+   "error": null
+  }
+ ],
+ "summary": "A 65-year-old man has a left forearm skin infection, hypertension, hyperlipidemia and chronic kidney disease stage 3a; creatinine and potassium have risen to 1.5 mg/dL and 5.3 mmol/L. Bactrim DS is listed despite a sulfa allergy with hives, although one record says no known allergies; the allergy and treatment need checking with a doctor or pharmacist. Lisinopril is listed at both 10 mg and 20 mg daily, and naproxen is listed despite discharge advice to avoid NSAIDs; these discrepancies also need checking.",
+ "explanations": {
+  "en": {
+   "overview": "Your records show a left forearm skin infection, high blood pressure, high cholesterol, and long-term kidney disease. The papers also disagree about your sulfa allergy and lisinopril dose, and naproxen needs checking against another paper.",
+   "medicines": [
+    {
+     "title": "Bactrim DS",
+     "explanation": "This antibiotic is used for infections. The paper says 1 tablet twice daily for 7 days. It belongs to the sulfa family, and your records list sulfa allergy with hives; ask a doctor or pharmacist before taking it."
+    },
+    {
+     "title": "Naproxen 500 mg",
+     "explanation": "This is a pain reliever called an NSAID. The paper says 1 tablet twice daily with food for 7 days, but another paper says to avoid NSAIDs; ask a doctor or pharmacist about this."
+    },
+    {
+     "title": "Lisinopril 20 mg",
+     "explanation": "Lisinopril is commonly used for high blood pressure. This paper says 1 tablet by mouth once daily, but another lists a different dose; ask your doctor which dose you take now."
+    },
+    {
+     "title": "Atorvastatin 40 mg",
+     "explanation": "This medicine is commonly used to lower cholesterol. The paper says 1 tablet at bedtime."
+    },
+    {
+     "title": "Lisinopril 10 mg",
+     "explanation": "This paper says 1 tablet by mouth once daily. Another paper lists 20 mg, so the current dose needs checking with your doctor."
+    }
+   ],
+   "results": [
+    {
+     "title": "Kidney blood test",
+     "explanation": "Creatinine is a blood test used to check kidney function. It rose from 1.3 on 2026-05-12 to 1.5 mg/dL on 2026-12-04, above the listed range."
+    },
+    {
+     "title": "Potassium",
+     "explanation": "Potassium is a mineral in your blood. It rose from 4.6 on 2026-05-12 to 5.3 mmol/L on 2026-12-04, above the listed range."
+    },
+    {
+     "title": "LDL cholesterol",
+     "explanation": "LDL is often called bad cholesterol. It fell from 161 on 2026-05-12 to 96 mg/dL on 2026-12-04, within the listed range."
+    },
+    {
+     "title": "Blood sugar",
+     "explanation": "Glucose, or blood sugar, was 101 on 2026-05-12 and 97 mg/dL on 2026-12-04. The latest result is within the listed range."
+    },
+    {
+     "title": "HDL cholesterol",
+     "explanation": "HDL is often called good cholesterol. It was 41 on 2026-05-12 and 43 mg/dL on 2026-12-04, within the listed range."
+    }
+   ],
+   "questions_for_doctor": [
+    "My papers list sulfa allergy with hives, but another says no known allergies. Can you check my allergy record and whether Bactrim is appropriate for me?",
+    "Which lisinopril dose do I take now: 10 mg or 20 mg?",
+    "Is naproxen appropriate for me, given that another paper says to avoid NSAIDs?",
+    "What do my rising creatinine and potassium results mean, and do they need checking again?"
+   ]
+  },
+  "hi": {
+   "overview": "आपके कागज़ों में बाएं हाथ की त्वचा का संक्रमण, उच्च रक्तचाप, बढ़ी हुई चर्बी और गुर्दे की पुरानी बीमारी दर्ज हैं। सल्फा एलर्जी और कुछ दवाओं के बारे में कागज़ों में अंतर है; इन्हें डॉक्टर या फार्मासिस्ट से जाँचना ज़रूरी है।",
+   "medicines": [
+    {
+     "title": "Bactrim DS",
+     "explanation": "यह संक्रमण के लिए इस्तेमाल होने वाली एंटीबायोटिक है। पर्चे में 7 दिनों तक दिन में 2 बार 1 गोली लिखी है। इसमें सल्फा परिवार की दवा है और आपके दूसरे कागज़ों में सल्फा से पित्ती की एलर्जी दर्ज है; इसे लेने से पहले डॉक्टर या फार्मासिस्ट से बात करें।"
+    },
+    {
+     "title": "Naproxen 500 mg",
+     "explanation": "यह दर्द कम करने की दवा है। पर्चे में 7 दिनों तक खाने के साथ दिन में 2 बार 1 गोली लिखी है। एक दूसरे कागज़ में इस तरह की दर्द की दवाओं से बचने को कहा गया है; डॉक्टर या फार्मासिस्ट से जाँचें।"
+    },
+    {
+     "title": "Lisinopril 20 mg",
+     "explanation": "यह आम तौर पर रक्तचाप के लिए दी जाती है। एक पर्चे में दिन में 1 बार मुंह से 1 गोली लिखी है।"
+    },
+    {
+     "title": "Lisinopril 10 mg",
+     "explanation": "दूसरे पर्चे में इसी दवा की 10 mg वाली 1 गोली दिन में 1 बार मुंह से लिखी है। अभी कौन-सी मात्रा लेनी है, यह डॉक्टर से जाँचें।"
+    },
+    {
+     "title": "Atorvastatin 40 mg",
+     "explanation": "यह खून में कोलेस्ट्रॉल नाम की चर्बी कम करने के लिए इस्तेमाल होती है। पर्चे में सोते समय 1 गोली लिखी है।"
+    }
+   ],
+   "results": [
+    {
+     "title": "क्रिएटिनिन बढ़ा है",
+     "explanation": "क्रिएटिनिन एक जाँच है जो गुर्दों के काम को समझने में मदद करती है। यह 2026-05-12 को 1.3 से बढ़कर 2026-12-04 को 1.5 mg/dL हुआ, जो दी गई सीमा 0.7–1.3 से ऊपर है।"
+    },
+    {
+     "title": "पोटैशियम बढ़ा है",
+     "explanation": "पोटैशियम खून में पाया जाने वाला एक खनिज है। यह 2026-05-12 को 4.6 से बढ़कर 2026-12-04 को 5.3 mmol/L हुआ, जो दी गई सीमा 3.5–5.1 से ऊपर है।"
+    },
+    {
+     "title": "कोलेस्ट्रॉल में बदलाव",
+     "explanation": "LDL, जिसे अक्सर खराब कोलेस्ट्रॉल कहा जाता है, 2026-05-12 को 161 से घटकर 2026-12-04 को 96 mg/dL हुआ। HDL, जिसे अच्छा कोलेस्ट्रॉल कहा जाता है, 41 से 43 mg/dL हुआ।"
+    },
+    {
+     "title": "खून की शक्कर",
+     "explanation": "ग्लूकोज़ यानी खून की शक्कर 2026-05-12 को 101 और 2026-12-04 को 97 mg/dL थी।"
+    }
+   ],
+   "questions_for_doctor": [
+    "मेरे कागज़ों में सल्फा से पित्ती की एलर्जी भी लिखी है और एक जगह कोई ज्ञात एलर्जी नहीं लिखी है। Bactrim DS लेने से पहले मुझे क्या करना चाहिए?",
+    "मुझे अभी Lisinopril की 10 mg या 20 mg वाली मात्रा के बारे में क्या करना चाहिए?",
+    "एक कागज़ में Naproxen जैसी दर्द की दवाओं से बचने को कहा गया है। मेरे लिए इस पर्चे का क्या मतलब है?",
+    "बढ़े हुए क्रिएटिनिन और पोटैशियम के बारे में मुझे क्या जानना चाहिए?"
+   ]
+  }
+ }
+}

@@ -3,8 +3,8 @@
   "patients": 118,
   "facts_checked": 40011,
   "facts_lost": 0,
-  "problems_planted": 1298,
-  "problems_caught": 1298,
+  "problems_planted": 1534,
+  "problems_caught": 1534,
   "harmless_cases": 472,
   "harmless_cases_left_alone": 472,
   "false_alarms": 0,
@@ -17,6 +17,8 @@
     "allergy, same family": "118/118",
     "allergy, brand name only": "118/118",
     "someone else's paper": "118/118",
+    "relative with the same surname": "118/118",
+    "refill medicine, new dose": "118/118",
     "paper without a date": "118/118",
     "two labs disagree": "118/118",
     "blood group differs": "118/118",
@@ -31,5 +33,5 @@
     "duplicate": 5,
     "allergy_risk": 1
   },
-  "seconds": 28.7
+  "seconds": 32.2
 }

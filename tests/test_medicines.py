@@ -7,6 +7,7 @@ from passport.medicines import (
     days_of,
     family_of_allergy,
     ingredients_of,
+    same_strength,
     strength_of,
     times_a_day,
 )
@@ -43,6 +44,13 @@ class TestMedicines(unittest.TestCase):
         self.assertEqual(strength_of("50 mcg"), ((0.05,), "mg"))
         self.assertEqual(strength_of("500/125 mg"), ((500.0, 125.0), "mg"))
         self.assertIsNone(strength_of("1 tablet", None))
+
+    def test_strengths_without_a_unit(self) -> None:
+        self.assertTrue(same_strength(strength_of("Telma 40"), strength_of("40 mg")))
+        self.assertTrue(same_strength(strength_of("Thyronorm 50"), strength_of("50 mcg")))
+        self.assertTrue(same_strength(strength_of("Moxikind-CV 625"), strength_of("500/125 mg")))
+        self.assertFalse(same_strength(strength_of("Telma 40"), strength_of("80 mg")))
+        self.assertFalse(same_strength(strength_of("500 mg"), strength_of("1000 mg")))
 
     def test_frequencies(self) -> None:
         for written, expected in {

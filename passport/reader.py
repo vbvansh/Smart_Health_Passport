@@ -83,6 +83,8 @@ class PageReading(BaseModel):
     patient_blood_group: str | None
     patient_phone: str | None = Field(description="The patient's own phone, never the clinic's")
     patient_address: str | None = Field(description="The patient's own address, never the clinic's")
+    emergency_contact: str | None = Field(description="Name and relation of the person to call in an emergency")
+    emergency_phone: str | None
     facility: str | None = Field(description="Clinic, hospital, pharmacy or lab name")
     doctor: str | None
     no_known_allergies: bool = Field(description="True only if the page says so, e.g. 'NKDA'")
