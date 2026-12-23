@@ -36,6 +36,7 @@ def main() -> None:
             pages = sorted(state["results"], key=lambda p: (p.upload_id, p.page_number))
             passport = organize(name, pages, today=TODAY)
             saved = {
+                "today": TODAY.isoformat(),
                 "pages": [p.model_dump(mode="json") for p in pages],
                 "summary": summarise_for_doctor(ai, passport, TODAY),
                 "explanations": {code: explain(ai, passport, code, TODAY).model_dump() for code in ("en", "hi")},

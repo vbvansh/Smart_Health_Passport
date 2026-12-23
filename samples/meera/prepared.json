@@ -1,4 +1,5 @@
 {
+ "today": "2026-12-24",
  "pages": [
   {
    "upload_id": "01-family-doctor-feb.jpg",
@@ -98,10 +99,11 @@
      }
     ],
     "ordered_tests": [
-     "HbA1c after 3 months"
+     "HbA1c"
     ],
     "advice": [
-     "Walk 30 min daily."
+     "Walk 30 min daily.",
+     "HbA1c after 3 months."
     ]
    },
    "has_text": false,
@@ -694,7 +696,7 @@
       "frequency": "3 times a day as needed",
       "timing": null,
       "duration": null,
-      "instructions": "Adults; do not take with other medicines containing paracetamol",
+      "instructions": "Adults. Do not take with other medicines containing paracetamol",
       "status": "unknown",
       "start_date": null,
       "end_date": null
@@ -738,7 +740,7 @@
       "raw_quote": "Tab Shelcal 500 0-1-0 after lunch",
       "confidence": "high",
       "name": "Shelcal 500",
-      "generic_name": "Calcium carbonate + Cholecalciferol",
+      "generic_name": "Calcium carbonate + Vitamin D3",
       "generic_is_printed": false,
       "dose": null,
       "frequency": "0-1-0",
@@ -901,154 +903,162 @@
    "error": null
   }
  ],
- "summary": "54-year-old woman with a lower-left dental abscess, type 2 diabetes, dyslipidemia, vitamin D deficiency, hypertension and dizziness on standing; HbA1c, fasting glucose and LDL have fallen, while hemoglobin and vitamin D have risen. Urgent medication review is needed: the recent amoxicillin prescription conflicts with a reported penicillin allergy involving an itchy rash and lip swelling; metformin and paracetamol regimens also need reconciliation, as does overlapping vitamin D. Confirm whether the undated slip remains current and clarify Autrin dosing; the husband’s blood-test paper remains excluded pending confirmation of ownership.",
+ "summary": "A 54-year-old woman has an active lower-left dental abscess, type 2 diabetes, dyslipidemia, vitamin D deficiency, hypertension and dizziness on standing; HbA1c and fasting glucose have fallen but remain high, while hemoglobin has risen but remains low. Moxikind-CV contains amoxicillin despite a documented penicillin allergy with rash and lip swelling; the patient should check with a doctor or pharmacist before taking it. Medication reconciliation is needed for conflicting metformin records, possible duplicate paracetamol and vitamin D3, an undated paper and incomplete Autrin directions; another paper is excluded pending confirmation of ownership.",
  "explanations": {
   "en": {
-   "overview": "Your papers list a penicillin allergy and a medicine from the penicillin family. Please check with a doctor or pharmacist before taking Moxikind-CV. Some medicine instructions and the ownership of a blood test paper also need checking.",
+   "overview": "Your papers list a dental abscess and several ongoing health conditions. Some medicine details need checking, especially because Moxikind-CV belongs to the penicillin family and your records list a penicillin allergy. Ask a doctor or pharmacist before taking it.",
    "medicines": [
     {
      "title": "Dolo 650",
-     "explanation": "This contains paracetamol and is used for pain. The paper says to take it as needed for 5 days."
+     "explanation": "This contains paracetamol for pain. The paper says to take it as needed for 5 days; Crocin Advance also contains paracetamol, so check the overlap."
     },
     {
      "title": "Moxikind-CV 625",
-     "explanation": "This is an antibiotic, a medicine used for infections. The paper says to take it morning and evening after food for 5 days, but it contains amoxicillin from the penicillin family; check with a doctor or pharmacist before taking it because of your listed allergy."
+     "explanation": "This contains amoxicillin and clavulanic acid and is used for infections. The paper says morning and evening after food for 5 days, but amoxicillin is in the penicillin family; ask a doctor or pharmacist before taking it because of your recorded allergy."
     },
     {
      "title": "Atorva 10",
-     "explanation": "This is used to lower cholesterol, a type of fat in the blood. The paper says to continue 1 tablet at bedtime."
+     "explanation": "Atorvastatin is used to lower cholesterol. The paper says 1 tablet at bedtime, to continue."
     },
     {
      "title": "D-Rise 60K",
-     "explanation": "This is a vitamin D supplement. The paper says to take 1 capsule once a week after lunch for 8 weeks; it needs checking because Shelcal also contains vitamin D."
+     "explanation": "This is a vitamin D supplement. The paper says 1 capsule once a week after lunch for 8 weeks; check its overlap with Shelcal 500."
     },
     {
      "title": "Metformin SR 1000 mg",
-     "explanation": "This is used for diabetes. The paper says 1 tablet morning and evening after food for 3 months, but the instructions differ from the Glycomet paper."
+     "explanation": "Metformin is used for blood sugar. The paper says 1 tablet morning and evening after food for 3 months, but another paper lists a different metformin dose."
     },
     {
      "title": "Glycomet 500 mg",
-     "explanation": "This also contains metformin and is used for diabetes. The paper says 500 mg morning and evening after food and to continue; check which metformin instructions apply now."
+     "explanation": "This also contains metformin. The paper says 500 mg morning and evening after food, to continue; check which metformin instructions apply now."
     },
     {
      "title": "Telma 40",
-     "explanation": "This is used for high blood pressure. The paper says to take it in the morning and continue."
+     "explanation": "Telmisartan is used for blood pressure. The paper says to take it in the morning and continue."
     },
     {
      "title": "Autrin",
-     "explanation": "The papers list it for the morning, but an undated slip does not clearly say the amount or how often to take it. Please check the instructions."
+     "explanation": "Autrin is commonly used as an iron supplement. The record lists 1-0-0, but the amount and how often to take it need checking."
     },
     {
      "title": "Crocin Advance",
-     "explanation": "This contains paracetamol and is used for pain. The paper says 1 to 2 tablets 3 times a day as needed and says not to take it with other medicines containing paracetamol, such as Dolo."
+     "explanation": "This contains paracetamol for pain. The paper says adults may take 1 to 2 tablets 3 times a day as needed and says not to take it with other medicines containing paracetamol; Dolo 650 also contains it."
     },
     {
      "title": "Shelcal 500",
-     "explanation": "This contains calcium and vitamin D. The paper says to take it after lunch; check its use alongside D-Rise."
+     "explanation": "This contains calcium and vitamin D3 and is used as a supplement. The paper says to take it after lunch; check its overlap with D-Rise 60K."
     }
    ],
    "results": [
     {
      "title": "Blood sugar",
-     "explanation": "Your fasting glucose fell from 168 to 124 mg/dL, but remains above the listed range. Your HbA1c, a measure of blood sugar over time, fell from 8.4% to 7.1% and is also above range."
+     "explanation": "Fasting glucose fell from 168 to 124 mg/dL, but the latest result is above the listed range. HbA1c, a measure of blood sugar over time, fell from 8.4% to 7.1% and is also above its listed range."
     },
     {
      "title": "Hemoglobin",
-     "explanation": "Hemoglobin helps carry oxygen in your blood. It rose from 11.2 to 11.9 g/dL but remains just below the listed range."
+     "explanation": "Hemoglobin, which helps carry oxygen in your blood, rose from 11.2 to 11.9 g/dL. The latest result is still just below the listed range."
     },
     {
-     "title": "Blood fats",
-     "explanation": "Total cholesterol was 228 mg/dL and triglycerides, another type of blood fat, were 188 mg/dL; both were above their listed ranges. LDL cholesterol fell from 142 to 92 mg/dL, within its latest listed range."
+     "title": "Cholesterol and blood fats",
+     "explanation": "Total cholesterol was 228 mg/dL and triglycerides, a type of blood fat, were 188 mg/dL; both were above their listed ranges. LDL, often called bad cholesterol, fell from 142 to 92 mg/dL, within its latest listed range."
     },
     {
      "title": "Kidney blood test",
-     "explanation": "Creatinine, a blood test used to check kidney function, rose from 0.9 to 1.0 mg/dL and stayed at 1.0 on the latest test. The latest value was within the listed range."
+     "explanation": "Creatinine, a blood test used to check kidney function, rose from 0.9 to 1.0 mg/dL and then stayed at 1.0. The latest result is within the listed range."
     },
     {
-     "title": "Vitamin D and weight",
-     "explanation": "Vitamin D rose from 18 to 34 ng/mL, within the latest listed range. Weight was recorded as 71 kg and then 69 kg."
+     "title": "Vitamin D",
+     "explanation": "Vitamin D rose from 18 to 34 ng/mL. The latest result is within the listed range."
+    },
+    {
+     "title": "Weight",
+     "explanation": "The record describes your weight as steady, changing from 71 to 69 kg."
     }
    ],
    "questions_for_doctor": [
-    "Given my penicillin allergy and past itchy rash and lip swelling, what should I do about Moxikind-CV?",
-    "Does the blood test paper named 10-blood-test-husband.jpg belong to me? Its facts were left out until this is confirmed.",
-    "Which metformin instructions apply now, and which paracetamol medicine should I use?",
-    "Do I still need D-Rise and Shelcal together, and is the undated slip still current? What are the correct Autrin instructions?",
-    "What do my results and dizziness when standing up quickly mean for my care?"
+    "One paper may belong to someone else; can we confirm whether it is mine and review the undated paper?",
+    "Given my penicillin allergy, including an itchy rash and swollen lips, what should I do about Moxikind-CV?",
+    "Which metformin instructions apply to me now: Metformin SR or Glycomet?",
+    "How should I handle the overlap between Dolo and Crocin, and between D-Rise and Shelcal? What are the correct instructions for Autrin?",
+    "What do my test trends mean for me, and should my dizziness when standing be checked?"
    ]
   },
   "hi": {
-   "overview": "आपके कागज़ों में पेनिसिलिन से एलर्जी और उसी परिवार की एक दवा, Moxikind-CV, दोनों दर्ज हैं। इसे लेने से पहले डॉक्टर या फार्मासिस्ट से तुरंत जाँच कराएँ। कुछ दवाओं की जानकारी अलग-अलग पर्चों में मेल नहीं खाती और एक जाँच की रिपोर्ट पर किसी दूसरे व्यक्ति का नाम है।",
+   "overview": "आपके कागज़ों में दांत के संक्रमण, मधुमेह और रक्तचाप समेत कुछ स्वास्थ्य समस्याएं दर्ज हैं। कुछ दवाओं और एक कागज़ की पहचान की जांच डॉक्टर से करना जरूरी है। पेनिसिलिन से एलर्जी दर्ज है, इसलिए Moxikind-CV लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।",
    "medicines": [
     {
      "title": "Dolo 650",
-     "explanation": "इसमें पैरासिटामोल है और यह दर्द के लिए है। 2026-12-22 के पर्चे में इसे जरूरत पड़ने पर 5 दिनों के लिए लिखा है।"
+     "explanation": "इसमें पैरासिटामोल है और यह दर्द के लिए है। कागज़ में इसे जरूरत पर 5 दिनों के लिए लिखा है। Crocin में भी पैरासिटामोल है; दोनों साथ लेने से दोहरी खुराक हो सकती है।"
     },
     {
      "title": "Moxikind-CV 625",
-     "explanation": "इसमें अमोक्सिसिलिन और क्लैवुलैनिक एसिड हैं; यह संक्रमण के लिए दी जाने वाली दवा है। पर्चे में खाने के बाद सुबह और रात 5 दिनों तक लिखा है, लेकिन अमोक्सिसिलिन पेनिसिलिन परिवार की है। आपकी एलर्जी के कारण इसे लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
+     "explanation": "यह संक्रमण की दवा है; कागज़ में इसे खाने के बाद सुबह और रात 5 दिनों के लिए लिखा है। इसमें एमोक्सिसिलिन है, जो पेनिसिलिन परिवार से है; आपकी एलर्जी के कारण इसे लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
     },
     {
      "title": "Atorva 10",
-     "explanation": "इसमें एटोरवास्टेटिन है, जो खून में चर्बी कम करने के लिए इस्तेमाल होती है। पर्चे में 1 गोली रात को सोते समय जारी रखने के लिए लिखा है।"
+     "explanation": "यह कोलेस्ट्रॉल के लिए इस्तेमाल होती है। कागज़ में 1 गोली रात को सोते समय जारी रखने के लिए लिखा है।"
     },
     {
      "title": "D-Rise 60K",
-     "explanation": "यह विटामिन D की दवा है। पर्चे में 1 कैप्सूल हफ्ते में 1 बार, दोपहर के खाने के बाद, 8 हफ्तों के लिए लिखा है।"
+     "explanation": "यह विटामिन D की कमी के लिए इस्तेमाल होती है। कागज़ में 1 कैप्सूल हफ्ते में 1 बार, दोपहर के खाने के बाद, 8 हफ्तों के लिए लिखा है। Shelcal में भी विटामिन D3 है, इसलिए दोनों की जांच कराएं।"
     },
     {
      "title": "Metformin SR 1000 mg",
-     "explanation": "यह खून की शुगर के लिए इस्तेमाल होती है। 2026-08-20 के पर्चे में 1 गोली सुबह और रात खाने के बाद, 3 महीनों के लिए लिखी है।"
+     "explanation": "यह खून में शुगर के लिए इस्तेमाल होती है। कागज़ में 1 गोली सुबह और 1 रात को खाने के बाद, 3 महीनों के लिए लिखी है; दूसरे कागज़ में मेटफॉर्मिन की अलग मात्रा है, इसलिए जांच कराएं।"
     },
     {
      "title": "Glycomet 500 mg",
-     "explanation": "इसमें भी मेटफॉर्मिन है और यह खून की शुगर के लिए इस्तेमाल होती है। 2026-02-14 के पर्चे में 500 mg सुबह और रात खाने के बाद जारी रखने को लिखा है; डॉक्टर से जाँचें कि अब कौन-सा पर्चा लागू है।"
+     "explanation": "इसमें भी मेटफॉर्मिन है। कागज़ में 500 mg सुबह और रात खाने के बाद जारी रखने के लिए लिखा है; डॉक्टर से पूछें कि अभी कौन-सी मेटफॉर्मिन लेनी है।"
     },
     {
      "title": "Telma 40",
-     "explanation": "इसमें टेल्मिसार्टन है, जो रक्तचाप के लिए इस्तेमाल होती है। पर्चे में इसे सुबह जारी रखने के लिए लिखा है।"
+     "explanation": "यह रक्तचाप के लिए इस्तेमाल होती है। कागज़ में इसे सुबह जारी रखने के लिए लिखा है।"
     },
     {
      "title": "Autrin",
-     "explanation": "रिकॉर्ड में इसे सुबह के लिए लिखा है, लेकिन बिना तारीख वाले पर्चे में इसकी मात्रा और कितनी बार लेना है, साफ नहीं है। डॉक्टर से इसकी पुष्टि करें।"
+     "explanation": "कागज़ में 1-0-0 लिखा है, जिसका मतलब सुबह लेना है। इसकी मात्रा और लेने का तरीका डॉक्टर से जांच लें।"
     },
     {
      "title": "Crocin Advance",
-     "explanation": "इसमें पैरासिटामोल 500 mg है और यह दर्द के लिए इस्तेमाल होती है। पर्चे में जरूरत पड़ने पर 1 से 2 गोलियाँ दिन में 3 बार लिखी हैं और दूसरी पैरासिटामोल वाली दवा के साथ न लेने को कहा है; Dolo में भी पैरासिटामोल है।"
+     "explanation": "इसमें पैरासिटामोल है, जो दर्द के लिए इस्तेमाल होता है। वयस्कों के लिए जरूरत पर दिन में 3 बार 1 से 2 गोलियां लिखी हैं; कागज़ कहता है कि इसे पैरासिटामोल वाली दूसरी दवाओं के साथ न लें।"
     },
     {
      "title": "Shelcal 500",
-     "explanation": "इसमें कैल्शियम और विटामिन D है। पर्चे में इसे दोपहर के खाने के बाद लिखा है; D-Rise में भी विटामिन D है, इसलिए दोनों की डॉक्टर से जाँच कराएँ।"
+     "explanation": "इसमें कैल्शियम और विटामिन D3 हैं, जो हड्डियों के लिए इस्तेमाल होते हैं। कागज़ में इसे दोपहर के खाने के बाद लिखा है; D-Rise के साथ कुल विटामिन D3 की जांच कराएं।"
     }
    ],
    "results": [
     {
-     "title": "शुगर की जाँच",
-     "explanation": "HbA1c, जो पिछले कुछ समय की औसत शुगर दिखाता है, 8.4% से घटकर 7.1% हुआ है, लेकिन अभी बताई गई सीमा से ऊपर है। खाली पेट शुगर भी 168 से घटकर 124 mg/dL हुई है, लेकिन यह भी सीमा से ऊपर है।"
+     "title": "खून में शुगर",
+     "explanation": "HbA1c, जो पिछले कुछ समय की शुगर का संकेत देता है, 8.4% से घटकर 7.1% हुआ है, लेकिन लिखी सीमा से ऊपर है। खाली पेट शुगर 168 से घटकर 124 mg/dL हुई है और यह भी सीमा से ऊपर है।"
     },
     {
      "title": "हीमोग्लोबिन",
-     "explanation": "हीमोग्लोबिन खून में ऑक्सीजन ले जाने में मदद करता है। यह 11.2 से बढ़कर 11.9 g/dL हुआ है, लेकिन अभी बताई गई सीमा से थोड़ा नीचे है।"
+     "explanation": "खून में ऑक्सीजन पहुंचाने वाला हीमोग्लोबिन 11.2 से बढ़कर 11.9 g/dL हुआ है, लेकिन लिखी सीमा से थोड़ा नीचे है।"
     },
     {
-     "title": "खून में चर्बी",
-     "explanation": "2026-02-12 को कुल कोलेस्ट्रॉल 228 और ट्राइग्लिसराइड्स 188 mg/dL थे, दोनों बताई गई सीमा से ऊपर थे। LDL कोलेस्ट्रॉल 142 से घटकर 92 mg/dL हुआ है और ताजा नतीजा बताई गई सीमा में है।"
+     "title": "कोलेस्ट्रॉल और ट्राइग्लिसराइड",
+     "explanation": "2026-02-12 को कुल कोलेस्ट्रॉल 228 और ट्राइग्लिसराइड, यानी खून में वसा का एक प्रकार, 188 mg/dL थे; दोनों लिखी सीमा से ऊपर थे। LDL, यानी एक तरह का कोलेस्ट्रॉल, 142 से घटकर 92 mg/dL हुआ और अब लिखी सीमा में है।"
     },
     {
-     "title": "किडनी की जाँच",
-     "explanation": "क्रिएटिनिन, जो किडनी की जाँच में काम आता है, 0.9 से बढ़कर 1 mg/dL हुआ और फिर 1 पर रहा। ताजा नतीजा बताई गई सीमा में है।"
+     "title": "क्रिएटिनिन",
+     "explanation": "क्रिएटिनिन गुर्दों की जांच में इस्तेमाल होता है। यह 0.9 से 1.0 mg/dL हुआ और अगली जांच में भी 1.0 रहा; ताजा नतीजा लिखी सीमा में है।"
     },
     {
-     "title": "विटामिन D और वजन",
-     "explanation": "विटामिन D 18 से बढ़कर 34 ng/mL हुआ है और ताजा नतीजा बताई गई सीमा में है। वजन 71 से 69 kg रहा है।"
+     "title": "विटामिन D",
+     "explanation": "विटामिन D 18 से बढ़कर 34 ng/mL हुआ है और ताजा नतीजा लिखी सीमा में है।"
+    },
+    {
+     "title": "वजन",
+     "explanation": "दर्ज वजन 71 से 69 kg हुआ है।"
     }
    ],
    "questions_for_doctor": [
-    "पेनिसिलिन से खुजली वाला दाना और होंठों में सूजन हुई थी। Moxikind-CV के बारे में मेरे लिए क्या उचित है?",
-    "Mr. Suresh Iyer के नाम वाली रक्त जाँच की रिपोर्ट क्या मेरी है? बिना तारीख वाली पर्ची क्या अब भी लागू है?",
-    "Metformin SR 1000 mg और Glycomet 500 mg के अलग-अलग पर्चों में से अब कौन-सा लागू है?",
-    "Dolo और Crocin दोनों में पैरासिटामोल है; दर्द के लिए कौन-सी जानकारी लागू है? D-Rise और Shelcal में विटामिन D की मात्रा भी क्या जाँची जा सकती है?",
-    "Autrin की मात्रा और उसे कितनी बार लेना है? जल्दी खड़े होने पर चक्कर आने और जाँच के नतीजों के बारे में भी क्या करना चाहिए?"
+    "एक कागज़ किसी दूसरे व्यक्ति का लग रहा है और अभी अलग रखा गया है। क्या आप मेरी पहचान से उसे जांचने में मदद कर सकते हैं?",
+    "पेनिसिलिन से खुजली वाले चकत्ते और होंठों में सूजन हुई थी। Moxikind-CV लेने से पहले इस बारे में क्या करना चाहिए?",
+    "Metformin SR 1000 mg और Glycomet 500 mg में से मुझे अभी कौन-सी दवा और किस तरह लेनी है?",
+    "Dolo और Crocin दोनों में पैरासिटामोल है। इन्हें लेकर मेरे लिए सही तरीका क्या है? D-Rise और Shelcal में विटामिन D3 भी साथ है; क्या इसकी मात्रा जांचनी चाहिए?",
+    "बिना तारीख वाला कागज़ क्या अभी भी लागू है? Autrin की मात्रा क्या है, और जल्दी खड़े होने पर चक्कर आने के बारे में क्या जांच चाहिए?"
    ]
   }
  }
