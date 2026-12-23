@@ -1,0 +1,17 @@
+# Tells Render how to run the website. Secrets are typed into Render, never saved here.
+services:
+  - type: web
+    name: smart-health-passport
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6.1-terra
+      - key: PAGES_PER_DAY
+        value: "100"
+      - key: PAGES_PER_VISITOR
+        value: "25"
