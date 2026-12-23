@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-23",
+  "papers": 118,
+  "kinds": {
+    "prescription": 38,
+    "lab_report": 41,
+    "letter": 39
+  },
+  "handwritten_style": 18,
+  "could_not_read": 0,
+  "second_looks": 0,
+  "fields": {
+    "patient name": {
+      "on_the_paper": 118,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "date of birth": {
+      "on_the_paper": 118,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "paper date": {
+      "on_the_paper": 118,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "medicine name": {
+      "on_the_paper": 408,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "medicine strength": {
+      "on_the_paper": 408,
+      "found": 0.998,
+      "invented_or_wrong": 0.002
+    },
+    "how often": {
+      "on_the_paper": 408,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "lab result": {
+      "on_the_paper": 540,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "lab unit": {
+      "on_the_paper": 540,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "condition": {
+      "on_the_paper": 18,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    },
+    "allergy": {
+      "on_the_paper": 25,
+      "found": 1.0,
+      "invented_or_wrong": 0.0
+    }
+  },
+  "dollars": 1.065,
+  "seconds": 106
+}

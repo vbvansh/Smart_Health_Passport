@@ -38,5 +38,5 @@ def paid_client(purpose: str, model: str | None = None):
 def save_result(name: str, result: dict) -> None:
     RESULTS.mkdir(exist_ok=True)
     path = RESULTS / f"{name}.json"
-    path.write_text(json.dumps({"date": datetime.now(UTC).date().isoformat()} | result, indent=2) + "\n", "utf-8")
+    path.write_text(json.dumps({"date": datetime.now(UTC).date().isoformat()} | result, indent=2) + "\n", "utf-8", newline="\n")
     print(f"Saved {path.relative_to(ROOT)}")

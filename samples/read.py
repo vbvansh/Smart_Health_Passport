@@ -40,7 +40,7 @@ def main() -> None:
                 "summary": summarise_for_doctor(ai, passport, TODAY),
                 "explanations": {code: explain(ai, passport, code, TODAY).model_dump() for code in ("en", "hi")},
             }
-            (FOLDER / name / "prepared.json").write_text(json.dumps(saved, indent=1, ensure_ascii=False) + "\n", "utf-8")
+            (FOLDER / name / "prepared.json").write_text(json.dumps(saved, indent=1, ensure_ascii=False) + "\n", "utf-8", newline="\n")
             print(f"{name}: {len(jobs)} pages, looks {[p.looks for p in pages]}")
 
 
