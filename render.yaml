@@ -5,7 +5,8 @@ services:
     runtime: docker
     plan: free
     healthCheckPath: /api/health
-    autoDeployTrigger: commit
+    region: singapore
+    autoDeployTrigger: checksPass # Only publish when all tests on GitHub pass.
     envVars:
       - key: OPENAI_API_KEY
         sync: false
