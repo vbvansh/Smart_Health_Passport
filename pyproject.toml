@@ -5,5 +5,22 @@ description = "Personal AI medical coordinator built with LangGraph and LangChai
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "fastapi>=0.168.4",
+    "langchain-core>=1.9.6",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.6",
+    "openai>=3.76.1",
+    "pillow>=13.0.0",
     "pydantic>=2.14.4",
+    "pypdfium2>=5.16.0",
+    "python-multipart>=0.0.37",
+    "segno>=1.6.6",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "playwright>=1.66.1",
+    "pyarrow>=27.0.0",
 ]
