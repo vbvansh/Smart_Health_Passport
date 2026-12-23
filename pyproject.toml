@@ -13,6 +13,7 @@ dependencies = [
     "pillow>=13.0.0",
     "pydantic>=2.14.4",
     "pypdfium2>=5.16.0",
+    "python-dotenv>=1.2.4",
     "python-multipart>=0.0.37",
     "segno>=1.6.6",
     "uvicorn[standard]>=0.58.0",
