@@ -106,6 +106,21 @@ FAMILIES = {
     },
 }  # fmt: skip
 
+# More common ingredients, so the Translator's checker can recognise them in a sentence.
+OTHER_INGREDIENTS = set(
+    "warfarin clopidogrel apixaban rivaroxaban heparin insulin glipizide gliclazide glimepiride pioglitazone "
+    "vildagliptin teneligliptin dapagliflozin empagliflozin semaglutide losartan valsartan ramipril enalapril "
+    "atenolol metoprolol bisoprolol carvedilol propranolol diltiazem verapamil digoxin amiodarone spironolactone "
+    "hydrochlorothiazide chlorthalidone torsemide simvastatin pravastatin fenofibrate montelukast levocetirizine "
+    "loratadine budesonide fluticasone prednisolone prednisone dexamethasone hydrocortisone methotrexate "
+    "hydroxychloroquine allopurinol febuxostat colchicine tramadol morphine oxycodone hydrocodone gabapentin "
+    "pregabalin amitriptyline sertraline fluoxetine escitalopram citalopram duloxetine venlafaxine alprazolam "
+    "clonazepam diazepam lorazepam zolpidem risperidone olanzapine quetiapine levetiracetam carbamazepine "
+    "phenytoin lamotrigine topiramate donepezil doxycycline metronidazole nitrofurantoin clindamycin vancomycin "
+    "fluconazole acyclovir oseltamivir ivermectin albendazole ondansetron domperidone metoclopramide rabeprazole "
+    "esomeprazole famotidine lactulose tamsulosin finasteride sildenafil estradiol progesterone".split()
+)
+
 # How people write a whole family as an allergy.
 FAMILY_WORDS = {
     "penicillin": "penicillin",
@@ -203,7 +218,6 @@ def strength_of(*texts: str | None) -> tuple[tuple[float, ...], str] | None:
 
 TIMES_A_DAY = [
     (r"\b(sos|prn|as needed|when needed|if needed|when required|as required)\b", "as needed"),
-    (r"\b(once|one time)\s+(a|per|every)?\s*week|\bweekly\b", "weekly"),
     (r"\b(qid|q\.?i\.?d|four times|4 times|every 6 hours|q6h|6 hourly)\b", 4),
     (r"\b(tds|tid|t\.?i\.?d|t\.?d\.?s|thrice|three times|3 times|every 8 hours|q8h|8 hourly)\b", 3),
     (r"\b(bd|bid|b\.?i\.?d|b\.?d|twice|two times|2 times|every 12 hours|q12h|12 hourly|morning and (night|evening))\b", 2),
@@ -214,9 +228,16 @@ TIMES_A_DAY = [
 def times_a_day(frequency: str | None) -> int | str | None:
     """'1-0-1', 'BD' and 'twice daily' all become 2. Unknown wording gives None."""
     text = (frequency or "").casefold()
-    pattern = re.search(r"\b([\d½]+(?:\s*[-–+]\s*[\d½]+){2,3})\b", text)
+    # Weekly medicines taken daily can be deadly, so these are checked before anything else.
+    if weekly := re.search(r"\b(\w+)?\s*(?:times?|days?)?\s*(?:in a|a|per|every|each|in)\s+week\b|\bweekly\b", text):
+        return "weekly" if weekly[1] in (None, "once", "one", "1") else f"{weekly[1]} a week"
+    if re.search(r"\balternate\b|\bevery other day\b|\balt\b", text):
+        return "alternate days"
+    if re.search(r"\bmonth(ly)?\b", text) and not re.search(r"\bfor\b", text):
+        return "monthly"
+    pattern = re.search(r"([\d½]+(?:\s*[-–—+]\s*[\d½]+){2,3})(?!\d)", text)
     if pattern:
-        doses = re.split(r"\s*[-–+]\s*", pattern[1])
+        doses = re.split(r"\s*[-–—+]\s*", pattern[1])
         return sum(1 for d in doses if d != "0")
     for words, answer in TIMES_A_DAY:
         if re.search(words, text):

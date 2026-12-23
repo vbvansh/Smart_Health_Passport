@@ -407,7 +407,8 @@ class Organizer:
 
     @staticmethod
     def _regimen(medicine: MedicationRecord) -> tuple:
-        return strength_of(medicine.dose, medicine.name), times_a_day(medicine.frequency)
+        generic = medicine.generic_name if "+" not in (medicine.generic_name or "") else None
+        return strength_of(medicine.dose, medicine.name, generic), times_a_day(medicine.frequency)
 
     def _merge_same_regimen(
         self, ingredients: tuple[str, ...], medicines: list[MedicationRecord]
@@ -598,7 +599,7 @@ class Organizer:
                 m.name
                 for r in paper.readings
                 for m in r.medications
-                if m.status != "stopped" and not (m.frequency and (m.dose or strength_of(m.name)))
+                if m.status != "stopped" and not (m.frequency and (m.dose or strength_of(m.name, m.generic_name)))
             ]
             if vague:
                 self.flag(

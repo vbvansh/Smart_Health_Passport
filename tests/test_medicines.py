@@ -48,7 +48,9 @@ class TestMedicines(unittest.TestCase):
         for written, expected in {
             "1-0-1": 2, "1 - 0 - 0": 1, "1-1-1-1": 4, "BD": 2, "twice daily": 2, "TDS after food": 3,
             "once daily": 1, "At bedtime": 1, "every 8 hours": 3, "SOS": "as needed",
-            "once a week": "weekly", "as directed": None, None: None,
+            "once a week": "weekly", "once in a week": "weekly", "every week": "weekly",
+            "3 times a week": "3 a week", "BD for 2 weeks": 2, "on alternate days": "alternate days",
+            "once a month": "monthly", "1 — 0 — ½": 2, "½-0-1 for 1 month": 2, "as directed": None, None: None,
         }.items():  # fmt: skip
             self.assertEqual(times_a_day(written), expected, written)
 
