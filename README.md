@@ -12,6 +12,8 @@ Add prescription photos, lab report PDFs, medicine labels, notes or voice notes,
 
 > This is a demo, not medical advice, and not a certified medical product. Please do not upload papers you want to keep private: they are sent to OpenAI to be read.
 
+**[Open the live demo](https://smart-health-passport.onrender.com)** (the free server sleeps, so the first visit can take a minute). Every design decision is explained in simple words in [docs/decisions.html](docs/decisions.html).
+
 ## How it works
 
 ```
@@ -37,6 +39,7 @@ papers -> READER -> check -> (look again) -> ORGANIZER -> passport -> TRANSLATOR
 | 1,534 problems planted in 118 patient histories | **All caught**, no false alarms, 472 of 472 harmless cases left alone |
 | 236 clinic forms filled in a real browser, 5,192 boxes checked | No wrong box, no form submitted |
 | Doctor Brief for 118 patients | All fit on one printed page |
+| 60 explanations and summaries for 20 patients, in English and Hindi | 59 without an unsupported claim, judged by a second AI |
 
 How to read these numbers:
 
@@ -69,6 +72,7 @@ uv run python -m evals.download                       # get the datasets
 uv run python -m evals.organizer                      # free
 uv run python -m evals.website                        # free
 uv run python -m evals.reading_synthea                # about $1
+uv run python -m evals.translator                     # about $0.60
 uv run python -m evals.ekacare --all                  # about $4.50
 ```
 
