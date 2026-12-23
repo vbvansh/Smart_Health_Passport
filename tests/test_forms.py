@@ -16,7 +16,8 @@ PASSPORT = organize(
         medications=[medicine("Metformin", "500 mg", "1-0-1"), medicine("Metformin", "1000 mg", "1-0-1"), medicine("Telma 40", None, "OD")],
         allergies=[allergy("Penicillin", reaction="rash")],
         conditions=[condition("Type 2 diabetes"), condition("Father had a heart attack", kind="history"),
-                    condition("Gall bladder removed in 2011", kind="history")]))],
+                    condition("Gall bladder removed in 2011", kind="history"), condition("Dyslipidemia"),
+                    condition("Smoked until 2010", kind="history")]))],
     edits=PatientProfile(date_of_birth=date(1972, 4, 12), emergency_contact="Suresh Iyer (husband)", emergency_phone="98450"),
     today=TODAY,
 )  # fmt: skip
@@ -67,6 +68,7 @@ class TestForms(unittest.TestCase):
 
     def test_tick_boxes_are_only_ticked_never_denied(self) -> None:
         self.assertIs(answer("Diabetes", "checkbox").value, True)
+        self.assertIs(answer("High cholesterol", "checkbox").value, True)
         heart = answer("Heart disease", "checkbox")
         self.assertEqual((heart.value, heart.status), (None, "missing"))
 

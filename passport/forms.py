@@ -80,7 +80,7 @@ CONDITION_WORDS = {
     "diabetes": ["diabet", "dm"],
     "high blood pressure": ["hypertensi", "high blood pressure"],
     "hypertension": ["hypertensi", "high blood pressure"],
-    "high cholesterol": ["cholesterol", "lipid"],
+    "high cholesterol": ["high cholesterol", "hypercholesterol", "hyperlipid", "dyslipid", "raised lipid"],
     "kidney": ["kidney", "renal", "nephro"],
     "heart": ["heart", "cardiac", "cardio", "coronary", "angina", "myocard"],
     "asthma": ["asthma"],
@@ -166,6 +166,7 @@ def fill_form(
     active = [c for c in passport.conditions if c.kind == "diagnosis" and c.status != "resolved"]
     history = [c for c in passport.conditions if c.kind == "history" or c.status == "resolved"]
     family = [c for c in history if re.search(r"family|father|mother|parent|brother|sister", f"{c.name} {c.notes}".casefold())]
+    habits = [c for c in history if re.search(r"smok|tobacco|alcohol|drink", c.name.casefold())]
     contact = re.match(r"\s*([^,(]+?)\s*(?:[,(]\s*([^),]+?)\s*\)?)?\s*$", p.emergency_contact or "")
 
     def medicine_line(m) -> str:
@@ -195,7 +196,7 @@ def fill_form(
         "medicines": lambda: listed([medicine_line(m) for m in medicines]),
         "takes_medicines": lambda: "Yes" if medicines else None,
         "conditions": lambda: listed([c.name for c in active]),
-        "past_history": lambda: listed([c.name + (f" ({c.notes})" if c.notes else "") for c in history if c not in family]),
+        "past_history": lambda: listed([c.name + (f" ({c.notes})" if c.notes else "") for c in history if c not in family + habits]),
         "family_history": lambda: listed([c.name for c in family]),
         "today": today.isoformat,
     }  # fmt: skip
