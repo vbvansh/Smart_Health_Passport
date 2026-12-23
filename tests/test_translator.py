@@ -85,6 +85,7 @@ class TestBrief(unittest.TestCase):
         self.assertEqual([a.text for a in brief.allergies], ["Penicillin"])
         self.assertEqual([m.text for m in brief.medicines], ["Metformin", "Folvite"])
         self.assertEqual(brief.results[0].text, "HbA1c: 7.2 %")
+        self.assertNotIn("Ravi", brief.model_dump_json())
         self.assertIn("8.1 → 7.2", brief.trends[0].text)
 
     def test_long_lists_are_cut_and_the_cut_is_shown(self) -> None:

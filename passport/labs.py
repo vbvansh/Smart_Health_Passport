@@ -105,4 +105,5 @@ def build_trends(results: list[LabResultRecord]) -> list[LabTrend]:
                 ],
             )
         )
-    return sorted(trends, key=lambda t: (-len(t.points), t.test_name))
+    outside = ("high", "low")
+    return sorted(trends, key=lambda t: (t.points[-1].flag not in outside, -len(t.points), t.test_name))

@@ -522,97 +522,105 @@
    "error": null
   }
  ],
- "summary": "A 65-year-old man has an active left forearm skin infection, hypertension, hyperlipidemia and recorded stage 3a chronic kidney disease; creatinine and potassium have risen to 1.5 mg/dL and 5.3 mmol/L, respectively. Bactrim DS is listed despite a reported sulfa allergy with hives, although another paper reports no known allergies; the allergy and treatment require checking with a doctor or pharmacist. Lisinopril is listed at both 10 mg and 20 mg daily, and naproxen is listed despite advice to avoid NSAIDs; both discrepancies need review.",
+ "summary": "A 65-year-old man has an active left forearm skin infection and recorded chronic kidney disease stage 3a; creatinine and potassium have risen to 1.5 mg/dL and 5.3 mmol/L, respectively. Bactrim DS is listed despite a sulfa allergy with hives, although another paper records no known allergies; this requires checking with a doctor or pharmacist before taking it. Please also clarify the conflicting lisinopril doses and the naproxen prescription despite advice to avoid NSAIDs.",
  "explanations": {
   "en": {
-   "overview": "Your papers list a skin infection on your left forearm and some medicine details that need checking. In particular, ask a doctor or pharmacist about Bactrim before taking it because your papers list a sulfa allergy. Your papers also disagree about lisinopril and naproxen.",
+   "overview": "Your papers list a sulfa drug allergy, but also list Bactrim, a sulfa antibiotic. Please ask a doctor or pharmacist before taking it. Your papers also need checking about naproxen and the correct lisinopril dose.",
    "medicines": [
     {
      "title": "Bactrim DS",
-     "explanation": "This antibiotic is commonly used for infections. The paper says to take 1 tablet twice daily for 7 days, but it is a sulfa antibiotic and your papers list a sulfa allergy with hives. Ask a doctor or pharmacist before taking it."
+     "explanation": "This antibiotic is commonly used for infections. The paper says 1 tablet twice daily for 7 days, but it belongs to the sulfa family and your papers list a sulfa allergy."
     },
     {
      "title": "Naproxen 500 mg",
-     "explanation": "This is a pain reliever. The paper says to take 1 tablet twice daily with food for 7 days, but another paper says to avoid this type of pain reliever. Ask a doctor or pharmacist about this."
+     "explanation": "This is a pain reliever. The paper says 1 tablet twice daily with food for 7 days, but another paper says to avoid this type of pain reliever."
     },
     {
      "title": "Lisinopril 20 mg",
-     "explanation": "Lisinopril is commonly used for high blood pressure. This paper says to take 1 tablet by mouth once daily, but another paper lists a different strength. Check with your doctor which instruction applies now."
+     "explanation": "This medicine is commonly used for high blood pressure. The paper says 1 tablet by mouth once daily, but another paper lists a different dose."
     },
     {
      "title": "Atorvastatin 40 mg",
-     "explanation": "This medicine is commonly used to lower cholesterol. The paper says to take 1 tablet at bedtime."
+     "explanation": "This medicine is commonly used to lower cholesterol. The paper says 1 tablet at bedtime."
     },
     {
      "title": "Lisinopril 10 mg",
-     "explanation": "This paper says to take 1 tablet by mouth once daily. It differs from the paper listing 20 mg, so check with your doctor which instruction applies now."
+     "explanation": "This is another listing for the blood pressure medicine. The paper says 1 tablet by mouth once daily; ask your doctor which lisinopril dose you take now."
     }
    ],
    "results": [
     {
      "title": "Kidney blood test",
-     "explanation": "Creatinine, a blood test used to check kidney function, rose from 1.3 to 1.5 mg/dL. The latest result was above the listed range of 0.7 to 1.3."
+     "explanation": "Creatinine, a waste product measured in blood, rose from 1.3 to 1.5 mg/dL. The latest result was above the listed range."
     },
     {
      "title": "Potassium",
-     "explanation": "Potassium, a mineral in your blood, rose from 4.6 to 5.3 mmol/L. The latest result was above the listed range of 3.5 to 5.1."
+     "explanation": "Potassium, a mineral in your blood, rose from 4.6 to 5.3 mmol/L. The latest result was above the listed range."
     },
     {
      "title": "Blood sugar",
-     "explanation": "Glucose, or blood sugar, was steady, changing from 101 to 97 mg/dL."
+     "explanation": "Glucose, or blood sugar, was steady: 101 and then 97 mg/dL."
     },
     {
      "title": "Cholesterol",
-     "explanation": "LDL cholesterol fell from 161 to 96 mg/dL. HDL cholesterol was steady, changing from 41 to 43 mg/dL."
+     "explanation": "LDL, often called bad cholesterol, fell from 161 to 96 mg/dL. HDL, often called good cholesterol, was steady at 41 and then 43 mg/dL."
     }
    ],
    "questions_for_doctor": [
-    "My papers list a sulfa allergy with hives, but another says I have no known allergies. Can you check this, and what should I do about Bactrim?",
-    "Am I currently meant to take lisinopril 10 mg or 20 mg?",
-    "One paper says to avoid pain relievers like naproxen, but another lists naproxen. What should I do?",
+    "My papers list hives from sulfa drugs, but another paper says no known allergies. Can you check this and tell me what to do about Bactrim?",
+    "Which lisinopril dose do I take now: 10 mg or 20 mg?",
+    "Is naproxen appropriate for me when another paper says to avoid this type of pain reliever?",
     "What do my rising creatinine and potassium results mean, and do they need checking again?"
    ]
   },
   "hi": {
-   "overview": "कागज़ों में बाईं बांह की त्वचा के संक्रमण और गुर्दे से जुड़ी जानकारी दर्ज है। दवाओं और एलर्जी के बारे में कुछ कागज़ों में अंतर है, जिन्हें डॉक्टर या फार्मासिस्ट से जांचना ज़रूरी है।",
+   "overview": "कागज़ों में बाईं बाँह की त्वचा का संक्रमण और कुछ दवाओं के बारे में अलग-अलग जानकारी दर्ज है। सल्फा दवा से एलर्जी और Bactrim DS के बारे में इसे लेने से पहले डॉक्टर या फार्मासिस्ट से जाँच कराएँ।",
    "medicines": [
     {
      "title": "Bactrim DS",
-     "explanation": "यह संक्रमण के लिए दी जाने वाली एंटीबायोटिक है। पर्चे में 7 दिन तक दिन में 2 बार 1 गोली लिखी है। इसमें सल्फा परिवार की दवा है और आपके कागज़ों में सल्फा से पित्ती की एलर्जी दर्ज है; इसे लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
+     "explanation": "यह संक्रमण के लिए इस्तेमाल होने वाली एंटीबायोटिक है। कागज़ में 7 दिनों तक रोज़ 2 बार 1 गोली लिखी है, लेकिन इसमें सल्फा दवा है और आपकी सल्फा एलर्जी दर्ज है; इसे लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।"
     },
     {
      "title": "Naproxen 500 mg",
-     "explanation": "यह दर्द की दवा है। पर्चे में 7 दिन तक खाने के साथ दिन में 2 बार 1 गोली लिखी है। दूसरे कागज़ में इस तरह की दर्द की दवाओं से बचने को कहा गया है, इसलिए डॉक्टर या फार्मासिस्ट से इसकी जांच कराएं।"
+     "explanation": "यह दर्द की दवा है; कागज़ में 7 दिनों तक खाने के साथ रोज़ 2 बार 1 गोली लिखी है। दूसरे कागज़ में इस तरह की दर्द की दवाओं से बचने को कहा गया है, इसलिए डॉक्टर या फार्मासिस्ट से जाँच कराएँ।"
     },
     {
-     "title": "Lisinopril 20 mg और 10 mg",
-     "explanation": "यह आम तौर पर रक्तचाप के लिए दी जाती है। अलग-अलग पर्चों में 20 mg और 10 mg की 1-1 गोली दिन में 1 बार मुंह से लेने को लिखा है। अभी कौन-सी मात्रा लेनी है, यह डॉक्टर से जांचें।"
+     "title": "Lisinopril 20 mg",
+     "explanation": "यह आम तौर पर रक्तचाप के लिए इस्तेमाल होती है। एक कागज़ में रोज़ मुँह से 1 गोली लिखी है, लेकिन दूसरे में अलग मात्रा है; सही मात्रा डॉक्टर से जाँचें।"
     },
     {
      "title": "Atorvastatin 40 mg",
-     "explanation": "यह आम तौर पर कोलेस्ट्रॉल कम करने के लिए दी जाती है। पर्चे में सोते समय 1 गोली लिखी है।"
+     "explanation": "यह आम तौर पर कोलेस्ट्रॉल, यानी खून में मौजूद वसा, कम करने के लिए इस्तेमाल होती है। कागज़ में सोते समय 1 गोली लिखी है।"
+    },
+    {
+     "title": "Lisinopril 10 mg",
+     "explanation": "यह आम तौर पर रक्तचाप के लिए इस्तेमाल होती है। एक कागज़ में रोज़ मुँह से 1 गोली लिखी है, लेकिन दूसरे में अलग मात्रा है; सही मात्रा डॉक्टर से जाँचें।"
     }
    ],
    "results": [
     {
-     "title": "क्रिएटिनिन बढ़ा है",
-     "explanation": "क्रिएटिनिन खून में मापा जाने वाला एक पदार्थ है, जिससे गुर्दों के काम का अंदाज़ा मिलता है। यह 1.3 से बढ़कर 1.5 mg/dL हुआ है; ताज़ा नतीजा दी गई सीमा 0.7–1.3 से ऊपर है।"
+     "title": "गुर्दे की जाँच",
+     "explanation": "क्रिएटिनिन, जिससे गुर्दे के काम की जानकारी मिलती है, 1.3 से बढ़कर 1.5 mg/dL हुआ है। यह दिए गए सामान्य दायरे 0.7–1.3 से ऊपर है।"
     },
     {
-     "title": "पोटैशियम बढ़ा है",
-     "explanation": "पोटैशियम खून में पाया जाने वाला एक खनिज है। यह 4.6 से बढ़कर 5.3 mmol/L हुआ है; ताज़ा नतीजा दी गई सीमा 3.5–5.1 से ऊपर है।"
+     "title": "पोटैशियम",
+     "explanation": "खून में पोटैशियम 4.6 से बढ़कर 5.3 mmol/L हुआ है। यह दिए गए सामान्य दायरे 3.5–5.1 से ऊपर है।"
     },
     {
-     "title": "कोलेस्ट्रॉल और शुगर में बदलाव",
-     "explanation": "LDL, यानी एक तरह का कोलेस्ट्रॉल, 161 से घटकर 96 mg/dL हुआ है। HDL 41 से 43 और शुगर 101 से 97 mg/dL के बीच लगभग स्थिर रहे हैं।"
+     "title": "खून में शक्कर",
+     "explanation": "ग्लूकोज़, यानी खून में शक्कर, 101 से 97 mg/dL हुआ है और लगभग स्थिर है।"
+    },
+    {
+     "title": "कोलेस्ट्रॉल",
+     "explanation": "LDL कोलेस्ट्रॉल 161 से घटकर 96 mg/dL हुआ है। HDL कोलेस्ट्रॉल 41 से 43 mg/dL हुआ है और लगभग स्थिर है।"
     }
    ],
    "questions_for_doctor": [
-    "मेरे कागज़ों में सल्फा से पित्ती की एलर्जी दर्ज है, लेकिन एक कागज़ में कोई ज्ञात एलर्जी नहीं लिखी है। Bactrim DS लेने से पहले क्या जांचना चाहिए?",
-    "कागज़ों में Lisinopril की 10 mg और 20 mg, दोनों मात्राएं हैं। मुझे अभी कौन-सी मात्रा लेनी है?",
-    "एक कागज़ में Naproxen जैसी दर्द की दवाओं से बचने को कहा है। क्या मेरा Naproxen वाला पर्चा जांच सकते हैं?",
-    "बढ़ते क्रिएटिनिन और पोटैशियम के लिए क्या जांच या निगरानी चाहिए?",
-    "मेरे कागज़ों में गुर्दे की पुरानी बीमारी दर्ज है। इसकी स्थिति और मेरी दवाओं के बारे में क्या जानना चाहिए?"
+    "मेरी सल्फा एलर्जी और पित्ती की जानकारी देखते हुए Bactrim DS के बारे में मुझे क्या करना चाहिए?",
+    "एक कागज़ में कोई ज्ञात एलर्जी नहीं लिखी है और दूसरे में सल्फा एलर्जी है। क्या आप इसे जाँचकर रिकॉर्ड सही कर सकते हैं?",
+    "Lisinopril की 10 mg और 20 mg वाली पर्चियों में से अभी मेरे लिए कौन-सी मात्रा सही है?",
+    "एक कागज़ में इस तरह की दर्द की दवाओं से बचने को कहा है; Naproxen के बारे में मुझे क्या करना चाहिए?",
+    "बढ़ते क्रिएटिनिन और पोटैशियम के नतीजों की क्या जाँच या निगरानी चाहिए?"
    ]
   }
  }

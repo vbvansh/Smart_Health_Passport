@@ -36,7 +36,7 @@ class PlainSummary(BaseModel):
 
 
 class BriefSummary(BaseModel):
-    summary: str = Field(description="At most three sentences for a doctor: who, main problems, what changed, open points")
+    summary: str = Field(description="At most three sentences and 70 words for a doctor: who, main problems, what changed, open points")
 
 
 RULES = """You explain a patient's own health records. You are not a doctor and must not act like one.
@@ -234,12 +234,17 @@ def build_brief(passport: HealthPassport, summary: str, today: date | None = Non
     def shorten(text: str, limit: int) -> str:
         return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0] + "…"
 
-    serious = [i.message for i in passport.flagged_issues if not i.resolved and i.severity != "info"]
+    # A mismatched paper is between the patient and us. The doctor should not see a relative's name.
+    serious = [
+        i.message for i in passport.flagged_issues
+        if not i.resolved and i.severity != "info" and i.issue_type != "identity_mismatch"
+    ]  # fmt: skip
+    date_text = lambda d: f"{d.day} {d:%b %Y}" if d else "no date"  # noqa: E731
     unusual = [r for r in latest_results(passport) if r.flag in ("high", "low")]
     lists: dict[str, list] = {
         "alerts": [shorten(m, 230) for m in serious],
         "allergies": [
-            BriefLine(text=a.substance, detail=", ".join(t for t in (a.reaction, a.severity) if t and t != "unknown"), alert=True)
+            BriefLine(text=a.substance[:1].upper() + a.substance[1:], detail=", ".join(t for t in (a.reaction, a.severity) if t and t != "unknown"), alert=True)
             for a in passport.allergies
         ],
         "medicines": [
@@ -255,7 +260,7 @@ def build_brief(passport: HealthPassport, summary: str, today: date | None = Non
         ],
         "results": [
             BriefLine(text=f"{shorten(r.test_name, 40)}: {r.value} {r.unit or ''}".strip(),
-                      detail=f"{r.flag}, range {shorten(r.reference_range or 'not written', 24)}, {r.test_date or 'no date'}", alert=True)
+                      detail=f"{r.flag}, range {shorten(r.reference_range or 'not written', 24)}, {date_text(r.test_date)}", alert=True)
             for r in unusual
         ],
         "trends": [
@@ -265,7 +270,7 @@ def build_brief(passport: HealthPassport, summary: str, today: date | None = Non
         ],
     }  # fmt: skip
     return DoctorBrief(
-        summary=shorten(summary, 600),
+        summary=shorten(summary, 700),
         **{name: items[: LIMITS[name]] for name, items in lists.items()},
         more={name: len(items) - LIMITS[name] for name, items in lists.items() if len(items) > LIMITS[name]},
         papers=len(passport.documents),

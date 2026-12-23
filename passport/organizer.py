@@ -146,6 +146,10 @@ def _listed(names: Iterable[str], limit: int = 4) -> str:
     return f"{shown} and {len(names) - limit} more" if len(names) > limit else shown
 
 
+def _nice(ingredient: str) -> str:
+    return re.sub(r"\b(d3|b12|b6|c|k2)\b", lambda m: m[1].upper(), ingredient)
+
+
 def _day(day: date | None) -> str:
     return f"{day.day} {day:%b %Y}" if day else "no date"
 
@@ -253,7 +257,9 @@ class Organizer:
             lab_results=lab_results,
             conditions=conditions,
             trends=build_trends(lab_results),
-            flagged_issues=sorted(self.issues, key=lambda i: (i.resolved, order[i.severity])),
+            flagged_issues=sorted(
+                self.issues, key=lambda i: (i.resolved, order[i.severity], i.issue_type != "allergy_risk")
+            ),
         )
 
     # --- Which papers count ---------------------------------------------
@@ -512,9 +518,9 @@ class Organizer:
                 key = (ingredient, *sorted(m.id for m in found))
                 self.flag(
                     "duplicate", "warning",
-                    f"{_listed(m.name for m in found)} all contain {ingredient}. Together this could be too much."
+                    f"{_listed(m.name for m in found)} all contain {_nice(ingredient)}. Together this could be too much."
                     if len(found) > 2 else
-                    f"{found[0].name} and {found[1].name} both contain {ingredient}. Together this could be too much.",
+                    f"{found[0].name} and {found[1].name} both contain {_nice(ingredient)}. Together this could be too much.",
                     [m.id for m in found], *key,
                 )  # fmt: skip
                 self._apply_choice("duplicate", key, found)
@@ -535,8 +541,9 @@ class Organizer:
                         number = to_number(value)
                         specimen = squash(r.specimen or "")
                         in_urine = "urine" in specimen or "urine" in squash(r.panel or "")
+                        unit = "mmHg" if name.startswith("Blood pressure (") else r.unit
                         test = (test_key(name), day, in_urine)
-                        key = (*test, squash(value) or value, unit_key(r.unit))
+                        key = (*test, squash(value) or value, unit_key(unit))
                         if key in results:
                             if all(s.upload_id != paper.id for s in results[key].sources):
                                 results[key].sources.append(source)
@@ -544,7 +551,7 @@ class Organizer:
                         computed = flag_from_range(number, limits)
                         flag = computed if r.flag == "unknown" else r.flag
                         record = LabResultRecord(
-                            id=make_id("lab", *key), test_name=name, value=value, numeric_value=number, unit=r.unit,
+                            id=make_id("lab", *key), test_name=name, value=value, numeric_value=number, unit=unit,
                             reference_range=limits, panel=r.panel, specimen=r.specimen, test_date=day, flag=flag,
                             confidence=r.confidence, sources=[source],
                         )  # fmt: skip
@@ -558,7 +565,7 @@ class Organizer:
                             )  # fmt: skip
                         others = by_test.setdefault(test, {})
                         for other_paper, other in others.items():
-                            if other_paper != paper.id and day and unit_key(other.unit) == unit_key(r.unit):
+                            if other_paper != paper.id and day and unit_key(other.unit) == unit_key(unit):
                                 self.flag(
                                     "other", "warning",
                                     f"Two papers give different {name} results for {_day(day)}: "

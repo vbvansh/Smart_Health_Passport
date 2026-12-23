@@ -101,6 +101,8 @@ def load_page(path: Path, media_type: str, number: int = 1) -> Page:
             raise UnreadableFile("This PDF is damaged or protected by a password.") from error
     try:
         with Image.open(path) as picture:
+            # Lets a 48-megapixel phone photo open at a smaller size, using far less memory.
+            picture.draft("RGB", (MAX_SIDE, MAX_SIDE))
             return Page(1, _to_jpeg(picture))
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as error:
         raise UnreadableFile("This picture could not be opened.") from error

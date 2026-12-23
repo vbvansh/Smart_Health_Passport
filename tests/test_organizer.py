@@ -153,7 +153,7 @@ class TestLabResults(unittest.TestCase):
 
     def test_blood_pressure_becomes_two_numbers(self) -> None:
         passport = build(
-            page("a", lab_results=[lab("BP", "150/95", "mmHg")]),
+            page("a", lab_results=[lab("BP", "150/95")]),
             page("b", document_date="2026-02-01", lab_results=[lab("Blood Pressure", "130/80", "mmHg")]),
         )
         self.assertEqual([t.direction for t in passport.trends], ["falling", "falling"])
