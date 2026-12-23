@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "patients": 118,
+  "facts_checked": 40011,
+  "facts_lost": 0,
+  "problems_planted": 1298,
+  "problems_caught": 1298,
+  "harmless_cases": 472,
+  "harmless_cases_left_alone": 472,
+  "false_alarms": 0,
+  "further_correct_warnings": 72,
+  "by_case": {
+    "dose changed": "118/118",
+    "frequency changed": "118/118",
+    "same medicine, two brands": "118/118",
+    "hidden in a combination": "118/118",
+    "allergy, same family": "118/118",
+    "allergy, brand name only": "118/118",
+    "someone else's paper": "118/118",
+    "paper without a date": "118/118",
+    "two labs disagree": "118/118",
+    "blood group differs": "118/118",
+    "value outside range marked normal": "118/118",
+    "same paper twice": "118/118",
+    "finished course, then a new dose": "118/118",
+    "initials instead of the full name": "118/118",
+    "unrelated allergy": "118/118"
+  },
+  "warnings_in_the_original_histories": {
+    "dose_conflict": 13,
+    "duplicate": 5,
+    "allergy_risk": 1
+  },
+  "seconds": 28.7
+}

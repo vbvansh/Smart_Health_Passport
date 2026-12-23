@@ -44,6 +44,7 @@ Judge the meaning, not the layout: accept different capitals, spacing, abbreviat
 An empty value, null and 'None' all mean the same. The same information may sit in a different field of the same
 medicine or test; that still counts. So if a line expects None but a value was given, it is met only when the
 checklist itself puts that same information in another field of that medicine. Otherwise the value was made up: not met.
+For dates, the same day is enough; ignore the time of day.
 Wrong numbers, wrong units and wrong medicines are never met. Return every line number exactly once."""
 
 

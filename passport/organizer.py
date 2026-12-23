@@ -259,11 +259,11 @@ class Organizer:
         named = [p for p in medical if p.patient_name]
         if not named:
             return medical
+        names = Counter(p.patient_name for p in named)
         owner = self.edits.full_name or max(
-            (p.patient_name for p in named),
-            key=lambda name: (sum(is_same_person(name, p.patient_name) for p in named), len(name)),
+            names,
+            key=lambda name: (sum(n for other, n in names.items() if is_same_person(name, other)), len(name)),
         )
-        self.owner_name = owner
         kept = []
         for paper in medical:
             if paper.patient_name and not is_same_person(paper.patient_name, owner):
@@ -354,10 +354,12 @@ class Organizer:
                     else:
                         continue
                     name = medicine.name if ingredient in squash(medicine.name) else f"{medicine.name} ({ingredient})"
+                    advice = "Ask a doctor or pharmacist before taking it."
+                    if not self._is_current(medicine):
+                        advice = f"It was prescribed earlier ({_day(medicine.recorded_date)}). Tell your doctor how you reacted to it."
                     self.flag(
                         "allergy_risk", severity,
-                        f"{name} {reason}, and your papers list an allergy to {allergy.substance}{seen}. "
-                        "Ask a doctor or pharmacist before taking it.",
+                        f"{name} {reason}, and your papers list an allergy to {allergy.substance}{seen}. {advice}",
                         [medicine.id, allergy.id], ingredient, allergy.id,
                     )  # fmt: skip
                     break

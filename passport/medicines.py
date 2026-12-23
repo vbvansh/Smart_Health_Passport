@@ -135,7 +135,7 @@ FAMILY_WORDS = {
 }
 
 STRENGTH = re.compile(
-    r"\d[\d.,]*(?:\s*[/+-]\s*\d[\d.,]*)*\s*(?:mg|mcg|µg|ug|gm|g|ml|iu|units?|u|%|meq|hr|actuat)\b"
+    r"\d[\d.,]*(?:\s*[/+-]\s*\d[\d.,]*)*\s*(?:mg|mcg|µg|ug|gm|g|ml|iu|units?|unt|u|%|meq|hr|actuat)\b"
     r"(?:\s*/\s*(?:\d[\d.,]*\s*)?(?:ml|mg|hr|actuat|dose|tab))?|%",
     re.IGNORECASE,
 )
@@ -192,7 +192,7 @@ def family_of_allergy(substance: str) -> str | None:
 
 TO_MG = {"mg": 1.0, "g": 1000.0, "gm": 1000.0, "mcg": 0.001, "µg": 0.001, "ug": 0.001}
 AMOUNT = re.compile(
-    r"(\d[\d.,]*(?:\s*[/+]\s*\d[\d.,]*)*)\s*(mg|mcg|µg|ug|gm|g|ml|iu|units?|%)(?![a-z])", re.IGNORECASE
+    r"(\d[\d.,]*(?:\s*[/+]\s*\d[\d.,]*)*)\s*(mg|mcg|µg|ug|gm|g|ml|iu|units?|unt|%)(?![a-z])", re.IGNORECASE
 )
 
 
@@ -212,7 +212,7 @@ def strength_of(*texts: str | None) -> tuple[tuple[float, ...], str] | None:
         else:
             if unit in TO_MG:
                 return tuple(round(n * TO_MG[unit], 6) for n in numbers), "mg"
-            return tuple(numbers), "unit" if unit.startswith("unit") or unit == "iu" else unit
+            return tuple(numbers), "unit" if unit.startswith("un") or unit == "iu" else unit
     return None
 
 
